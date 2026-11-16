@@ -5,7 +5,7 @@
     <link>https://ted.europa.eu/es/advanced-search</link>
     <description>Adjudicaciones publicadas en TED con fecha, adjudicatario e importe igual o superior a 500.000 euros.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 14 Nov 2026 11:30:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 06:33:58 +0000</lastBuildDate>
     <ttl>300</ttl>
     <atom:link href="https://raw.githubusercontent.com/plis2100/rss-adjudicaciones-ue-500000/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -14,6 +14,16 @@
       <guid isPermaLink="false">34b24d85475b23c92ec88c42abf161ae20eb7b3de13c6f45c886dc483b7620af</guid>
       <pubDate>Thu, 12 Nov 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Cellebrite (DE262608682)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.457.015,40 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Austria – Paquetes de software y sistemas de información – Cellebrite&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 792482-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; BMI - Sekt IV/Grp DDS/Abt 7&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; AUT&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/792482-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 12/11/2026 | INTEGRA LIFESCIENCES ITALY S.R.L. (09284460962) | 2.920.080,00 € | Italia – Aparatos para quirófano – SISTEMI AD ULTRASUONI PER CHIRURGIA EPATOBILIARE</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/796163-2026</link>
+      <guid isPermaLink="false">00af77182ff60406e9e60569750b7d2808278693c04f98df904fe5c42e2c8b13</guid>
+      <pubDate>Thu, 12 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; INTEGRA LIFESCIENCES ITALY S.R.L. (09284460962)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.920.080,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Aparatos para quirófano – SISTEMI AD ULTRASUONI PER CHIRURGIA EPATOBILIARE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 796163-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; ESTAR - Ente di Supporto Tecnico Amministrativo Regionale&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/796163-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -49,11 +59,31 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 09/11/2026 | ALTHEA ITALIA S.p.A. (01244670335) | 24.104.954,50 € | Italia – Servicios de reparación y mantenimiento de aparatos médicos y quirúrgicos – servizi integrati per la gestione, manutenzione e collaudo di sistemi e apparecchiature elettromedicali</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/785541-2026</link>
+      <guid isPermaLink="false">c487805699e8c7d50b819ed49bebf771c8f731f7dbb02fa7dbf109ef38c58e66</guid>
+      <pubDate>Mon, 09 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 09/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ALTHEA ITALIA S.p.A. (01244670335)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 24.104.954,50 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de reparación y mantenimiento de aparatos médicos y quirúrgicos – servizi integrati per la gestione, manutenzione e collaudo di sistemi e apparecchiature elettromedicali&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 785541-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; ASL 2 - LANCIANO VASTO CHIETI&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/785541-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 06/11/2026 | BWS GmbH (b53b4e5c-1f5c-48b3-aa8a-99b77f39ed98) | 784.282,00 € | Alemania – Servicios relacionados con la contaminación del agua – Entnahme von repräsentativen Grundwasserproben und Wasserstandsmessungen</title>
       <link>https://ted.europa.eu/es/notice/-/detail/777564-2026</link>
       <guid isPermaLink="false">362cd43698dfc8d5b84508d68d0cd2ca7e47c3f1ab42faabe2a77f8c8cd67240</guid>
       <pubDate>Fri, 06 Nov 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 06/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; BWS GmbH (b53b4e5c-1f5c-48b3-aa8a-99b77f39ed98)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 784.282,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Servicios relacionados con la contaminación del agua – Entnahme von repräsentativen Grundwasserproben und Wasserstandsmessungen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 777564-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; BVC Behörde für Finanzen und Bezirke&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/777564-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 04/11/2026 | JANSSEN-CILAG, S.A. (A28925899) | 86.779.165,88 € | España – Agentes antineoplásicos – Suministro sucesivo del medicamento "CILTACABTAGEN AUTOLEUCEL"</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788386-2026</link>
+      <guid isPermaLink="false">cfbca50f83417fafe437616f47b16e48c6a920ecc3c734f3396810e1109617a7</guid>
+      <pubDate>Wed, 04 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 04/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; JANSSEN-CILAG, S.A. (A28925899)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 86.779.165,88 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Agentes antineoplásicos – Suministro sucesivo del medicamento &amp;quot;CILTACABTAGEN AUTOLEUCEL&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788386-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Área Sanitaria da Coruña e Cee - Servicio Gallego de Salud&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788386-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -109,6 +139,26 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 02/11/2026 | Grünanlagen Schwarz GmbH (DE174330664) | 1.504.314,52 € | Alemania – Trabajos de construcción de edificios escolares – Greutschule Aalen Neubau Ganztagesbetreuung: Landschaftsbauarbeiten</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/792934-2026</link>
+      <guid isPermaLink="false">ed30049605df59772604f36d80e288be82dab039199c10bc4c8b3bdb0c738a56</guid>
+      <pubDate>Mon, 02 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 02/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Grünanlagen Schwarz GmbH (DE174330664)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.504.314,52 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Trabajos de construcción de edificios escolares – Greutschule Aalen Neubau Ganztagesbetreuung: Landschaftsbauarbeiten&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 792934-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Stadtverwaltung Aalen - Hochbauamt&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/792934-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 02/11/2026 | Bietergemeinschaft Matthäi Trimodalbau GmbH &amp; Co. KG / Stefen GmbH &amp; Co. KG, bestehend aus der Matthäi Trimodalbau GmbH &amp; Co. KG, Lilienthal, und der Stefen GmbH &amp; Co. KG, Oldenburg (UST.-ID: DE293228990) | 3.893.055,37 € | Alemania – Trabajos de construcción de vías férreas – Erweiterung der Anschlussbahn DP World in Wolfenbüttel-Linden</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/796292-2026</link>
+      <guid isPermaLink="false">10207f76e3dc1aea7eb24779ad5f53b7d33c6f2624aa5211797b4644efbca62b</guid>
+      <pubDate>Mon, 02 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 02/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Bietergemeinschaft Matthäi Trimodalbau GmbH &amp;amp; Co. KG / Stefen GmbH &amp;amp; Co. KG, bestehend aus der Matthäi Trimodalbau GmbH &amp;amp; Co. KG, Lilienthal, und der Stefen GmbH &amp;amp; Co. KG, Oldenburg (UST.-ID: DE293228990)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 3.893.055,37 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Trabajos de construcción de vías férreas – Erweiterung der Anschlussbahn DP World in Wolfenbüttel-Linden&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 796292-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; DP World Logistics Chemical Germany GmbH&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/796292-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 30/10/2026 | CONSORZIO STABILE ENERGOS (11569400010) / S.I.A. - SOCIETA' ITALIANA ACQUE S.R.L. (17476771005) / SPV SRL (10095551213) / GRUPPO D’ORIANO S.R.L (07828831219) | 21.400.752,43 € | Italia – Trabajos de construcción de plantas de tratamiento de aguas – PROCEDURA APERTA EX ARTT.71 E 108, COMMA 2 LETT. E) DEL D.LGS. N.36/2023 PER L&amp;#8217;AFFIDAMENTO DELL&amp;#8217;APPALTO INTEGRATO INERENTE ALLA REDAZIONE DELLA PROGETTAZIONE ESECUTIVA E ALL&amp;#8217;ESECUZIONE DEI LAVORI FINALIZZATI ALLA REALIZZAZIONE DEGLI IMPIANTI DI DEPURAZIONE A SERVIZIO DEL COMUNE DI MONDRAGONE (CE).</title>
       <link>https://ted.europa.eu/es/notice/-/detail/777147-2026</link>
       <guid isPermaLink="false">63a3c7c332f456c61691cd9e1ad316a6353e39a2f9bcc792cc9c9035164f5f00</guid>
@@ -144,6 +194,16 @@
       <guid isPermaLink="false">2ad2cdf771fc92b024564b11d90408868ce367c2b6108a9db315c1967f2e6135</guid>
       <pubDate>Fri, 30 Oct 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 30/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SWK Stadtwerke Kaiserslautern Versorgungs-AG (DE269607749)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 791.549,61 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Electricidad – Stromausschreibung Kliniken HochFranken für das Jahr 2027&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 784228-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Kliniken HochFranken&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/784228-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 30/10/2026 | SWK Stadtwerke Kaiserslautern Versorgungs-AG (DE 269607749) | 648.153,69 € | Alemania – Electricidad – Stromausschreibung Kliniken HochFranken für das Jahr 2028</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/786036-2026</link>
+      <guid isPermaLink="false">5734505153b7d57cb3fa1af77d13e563400b24490474cd1565b4af6b1c8a41ac</guid>
+      <pubDate>Fri, 30 Oct 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 30/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SWK Stadtwerke Kaiserslautern Versorgungs-AG (DE 269607749)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 648.153,69 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Electricidad – Stromausschreibung Kliniken HochFranken für das Jahr 2028&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 786036-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Kliniken HochFranken&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/786036-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -269,6 +329,16 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 22/10/2026 | Züblin AG (DE 147 843 723) | 46.648.998,19 € | Alemania – Trabajos de obra bruta – Rohbauarbeiten</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788569-2026</link>
+      <guid isPermaLink="false">cec14216f99027b6361668c36e842403ca256d2e3a5850a9c0afc1ae1b5c6f69</guid>
+      <pubDate>Thu, 22 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 22/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Züblin AG (DE 147 843 723)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 46.648.998,19 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Trabajos de obra bruta – Rohbauarbeiten&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788569-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Robert-Bosch-Krankenhaus GmbH&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788569-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 22/10/2026 | enercity AG (112e1e3b-925c-4c3a-8d6f-a937b89ce24b) / EMB Energieversorgung Miltenberg-Bürgstadt GmbH &amp; Co. KG (f4111a85-ced8-49a8-836d-d5f5541b76d6) | 1.400.321,39 € | Alemania – Electricidad – Stromausschreibung Stadt Wedel 2027 - 2029</title>
       <link>https://ted.europa.eu/es/notice/-/detail/765784-2026</link>
       <guid isPermaLink="false">ede1dcaeaec79898c786c8ba324c1bd6a4aac9ba596976c07442c19a4a38c001</guid>
@@ -294,6 +364,16 @@
       <guid isPermaLink="false">290bf9b0d566653e293c2338640a037368b6ec332e8e5ba5b2fbcac2eb3a28b7</guid>
       <pubDate>Wed, 21 Oct 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 21/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; EUROVIA SK, a.s. (31651518)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 921.756,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Eslovaquia – Betún y asfalto – Bitúmenová zmes obaľovaná za tepla ( 2026 - 2027 )&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 766542-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Regionálna správa a údržba ciest Nitra a.s.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; SVK&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/766542-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 21/10/2026 | Sud Servizi Società Cooperativa Sociale (01288320862) / SOL.MED. SOCIETA’ COOPERATIVA SOCIALE (05862420824) / SAN VITO S.C.S. (01232710861) / PARATORE ROSA MARIA (01047950868) | 38.927.716,50 € | Italia – Servicios de asistencia social con alojamiento – Gara europea volta alla conclusione di un accordo quadro con piu soggetti economici senza riapertura del confronto competitivo per l affidamento dei servizi di accoglienza per la durata di 36 mesi e dei servizi connessi ai cittadini stranieri richiedenti protezione internazionale presso centri collettivi con capacita ricettiva fino a 50 posti ubicati nella provincia di Enna per totale 400 posti</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788603-2026</link>
+      <guid isPermaLink="false">7230721c78431245676763c60cb5abdb7b12bc2dfd6e61d31406e055d31be7ec</guid>
+      <pubDate>Wed, 21 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 21/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Sud Servizi Società Cooperativa Sociale (01288320862) / SOL.MED. SOCIETA’ COOPERATIVA SOCIALE (05862420824) / SAN VITO S.C.S. (01232710861) / PARATORE ROSA MARIA (01047950868)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 38.927.716,50 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de asistencia social con alojamiento – Gara europea volta alla conclusione di un accordo quadro con piu soggetti economici senza riapertura del confronto competitivo per l affidamento dei servizi di accoglienza per la durata di 36 mesi e dei servizi connessi ai cittadini stranieri richiedenti protezione internazionale presso centri collettivi con capacita ricettiva fino a 50 posti ubicati nella provincia di Enna per totale 400 posti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788603-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; PREFETTURA UTG DI ENNA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788603-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -344,6 +424,16 @@
       <guid isPermaLink="false">595930f3932ea6d91b89a968dad7d355a532066d374545fdc842af344051914d</guid>
       <pubDate>Tue, 20 Oct 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 20/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; PORR Bau GmbH Tiefbau NL Salzburg (34160k)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 8.960.361,43 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Austria – Trabajos subterráneos distintos de los túneles, pozos y pasos subterráneos – Rahmenvereinbarung über Tiefbauleistungen in der Stadt Salzburg für 2027-2029&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 786573-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Salzburg Netz GmbH&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; AUT&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/786573-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 20/10/2026 | SAS PRELEVEO ARES CONTRÔLE (81946023900034) | 800.000,00 € | Francia – Auditoría medioambiental – Procédure formalisée avec négociation / Mission de contrôle des installations d'assainissement non collectif / phase candidature</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/795581-2026</link>
+      <guid isPermaLink="false">0f37419e6f351365ef09c5ba35cc56d940b3ba4036c6b3335021f76b239c67e8</guid>
+      <pubDate>Tue, 20 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 20/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SAS PRELEVEO ARES CONTRÔLE (81946023900034)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 800.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Francia – Auditoría medioambiental – Procédure formalisée avec négociation / Mission de contrôle des installations d&amp;#x27;assainissement non collectif / phase candidature&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 795581-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Alès Agglomération&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FRA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/795581-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -454,6 +544,16 @@
       <guid isPermaLink="false">c74bfa4a356726667107dcbea2b01be8365cffe25e074c2bab5c63cbb84c5585</guid>
       <pubDate>Thu, 15 Oct 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 15/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Naturgy Clientes Empresas, SAU (A08431090)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.667.414,12 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Gas natural – Suministro de gas natural para la planta de tratamiento de residuos SANDACH en el centro de tratamiento de residuos de COGERSA.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 790520-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Consejo de Administración de la Compañía para la Gestión de Residuos Sólidos en Asturias S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/790520-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 15/10/2026 | Samt &amp; Seidel KG (Jena HRA 503441) / Diemar Jung Zapfe GmbH (Jena HRB 109866) / ART-KON-TOR Kommunikation GmbH (Jena HRB 201749) | 8.403.361,00 € | Alemania – Servicios de marketing – Ausschreibung Leadagentur für das Landesmarketing Thüringens, verantwortet durch die Thüringer Staatskanzlei (TSK)</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/786121-2026</link>
+      <guid isPermaLink="false">fb73c578fb2c41deed62ea171018aa95577ea94a88cfb9d7d5a2b2ffa024d7fc</guid>
+      <pubDate>Thu, 15 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 15/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Samt &amp;amp; Seidel KG (Jena HRA 503441) / Diemar Jung Zapfe GmbH (Jena HRB 109866) / ART-KON-TOR Kommunikation GmbH (Jena HRB 201749)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 8.403.361,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Servicios de marketing – Ausschreibung Leadagentur für das Landesmarketing Thüringens, verantwortet durch die Thüringer Staatskanzlei (TSK)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 786121-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Freistaat Thüringen vertreten durch die Thüringer Staatskanzlei&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/786121-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -594,6 +694,26 @@
       <guid isPermaLink="false">92cc72ec1a3709f7e933a2b07641c24763ce128281aa9ca87e75fd3ce074c6c4</guid>
       <pubDate>Tue, 13 Oct 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Künstler Bahntechnik GmbH (0078e4d0-21b6-433d-8dc6-2830632a2de2)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 803.034,92 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Raíles de tranvía – Herstellen und Liefern von Gleisbaustoffen, GE Strecke 9402 Fernmeldeturm&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 741348-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; MV Mannheimer Verkehr GmbH&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/741348-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 13/10/2026 | Speculum Artigos Médicos (502996323) | 18.700.000,00 € | Portugal – Equipamiento médico – 2026/0409 - Concurso público internacional para aquisição de Monitores/ desfibrilhadores com telemetria</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/795966-2026</link>
+      <guid isPermaLink="false">418f9af9d75d4d8c5f579551a82a3baa3b1bbc330bcb5483c2bd07d8270cf433</guid>
+      <pubDate>Tue, 13 Oct 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Speculum Artigos Médicos (502996323)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 18.700.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Portugal – Equipamiento médico – 2026/0409 - Concurso público internacional para aquisição de Monitores/ desfibrilhadores com telemetria&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 795966-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Serviços Partilhados do Ministério da Saúde, EPE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; PRT&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/795966-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 13/10/2026 | Steuernagel Ingenieure GmbH (554aaad9-ed1b-4fd5-b73c-037295a1bac1) | 668.000,00 € | Alemania – Servicios de arquitectura, ingeniería y agrimensura – RV Vermessungsleistung</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788877-2026</link>
+      <guid isPermaLink="false">303fc2c81f06171b6566c3c6551add92e74d04fc06dfa3733fa3b0c2c87f470c</guid>
+      <pubDate>Tue, 13 Oct 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Steuernagel Ingenieure GmbH (554aaad9-ed1b-4fd5-b73c-037295a1bac1)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 668.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Servicios de arquitectura, ingeniería y agrimensura – RV Vermessungsleistung&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788877-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Stadtwerke Verkehrsgesellschaft Frankfurt am Main mbH (VGF)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788877-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -769,6 +889,16 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 09/10/2026 | SENSO PROFI d.o.o. (18966227376) / MEGRA D.O.O. BEOGRAD (19859608335) / Geo-centar, d.o.o. (99245324565) / Altium International d.o.o. (71106141762) / ReaX LAB d.o.o. (SR100124484) | 994.169,00 € | Croacia – Máquinas procesadoras de datos (hardware) – Prijenosna znanstvena oprema i radne stanice za projekt DIGIT</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/786252-2026</link>
+      <guid isPermaLink="false">406af55b86cb736e6ba284685c5f039945ba4607d683c0dfe88dbf0f65280b76</guid>
+      <pubDate>Fri, 09 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 09/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SENSO PROFI d.o.o. (18966227376) / MEGRA D.O.O. BEOGRAD (19859608335) / Geo-centar, d.o.o. (99245324565) / Altium International d.o.o. (71106141762) / ReaX LAB d.o.o. (SR100124484)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 994.169,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Croacia – Máquinas procesadoras de datos (hardware) – Prijenosna znanstvena oprema i radne stanice za projekt DIGIT&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 786252-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; HRVATSKI ŠUMARSKI INSTITUT&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; HRV&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/786252-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 09/10/2026 | Aerociencias - Formação e Manutenção Aeroportuária Lda (503122700) | 538.862,40 € | Portugal – Servicios de reparación y mantenimiento de vehículos de motor y equipo asociado – Aquisição de Serviços de Assistência Técnica e Manutenção Preventiva das Viaturas de Combate a Incêndios, Viaturas 4x4, Viaturas PCM e Ambulâncias dos Aeródromos das Ilhas do Pico, São Jorge, Graciosa e Corvo</title>
       <link>https://ted.europa.eu/es/notice/-/detail/767743-2026</link>
       <guid isPermaLink="false">0b7c52d3c64271f76e6d9e1be18ef10f179f9fba7ab2f16354d7dd980705e0b3</guid>
@@ -874,6 +1004,16 @@
       <guid isPermaLink="false">f12f8fff4ca84ab9342bdbbc0daa92a6dbf5122633c47108d8d5801282a77d25</guid>
       <pubDate>Thu, 08 Oct 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 08/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ARQUISOCIAL (B22183370)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.523.407,14 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de centros de día – Servicio de Centro de Día de Sant Llorenç, Centro de Día de Son Carrió, servicio de transporte adaptado, comedor social de Son Carrió, servicio de ayuda a domicilio y servicio de reparto de menús a domicilio&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 787156-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Junta de Gobierno del Ayuntamiento de Sant Llorenç des Cardassar&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/787156-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 08/10/2026 | SOLUTIA INNOVAWORLD TECHNOLOGIES, S.L. (B91447193) | 1.027.680,00 € | España – Paquetes de software y sistemas de información – Contratación suministro, puesta en marcha incluida, de una herramienta de control, gestión y securización del puesto de trabajo</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788649-2026</link>
+      <guid isPermaLink="false">6c855c959e94396d8acfbe5ea4eb582e878112922e1d72c51953062d6fdde60f</guid>
+      <pubDate>Thu, 08 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 08/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SOLUTIA INNOVAWORLD TECHNOLOGIES, S.L. (B91447193)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.027.680,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Paquetes de software y sistemas de información – Contratación suministro, puesta en marcha incluida, de una herramienta de control, gestión y securización del puesto de trabajo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788649-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788649-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -1229,6 +1369,16 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 02/10/2026 | WESPORT MODENA S.S.D. S.R.L. (03617620368) | 530.000,00 € | Italia – Servicios de explotación de instalaciones deportivas – Procedura aperta per l'affidamento del servizio di gestione dell'impianto sportivo denominato "Palamolza" - CIG: BC5B4D37BF</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/785591-2026</link>
+      <guid isPermaLink="false">092a8745f1e762d973f89d8fb8bd5c38df76719907009d6b5fd9a148926b4c5c</guid>
+      <pubDate>Fri, 02 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 02/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; WESPORT MODENA S.S.D. S.R.L. (03617620368)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 530.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de explotación de instalaciones deportivas – Procedura aperta per l&amp;#x27;affidamento del servizio di gestione dell&amp;#x27;impianto sportivo denominato &amp;quot;Palamolza&amp;quot; - CIG: BC5B4D37BF&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 785591-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; COMUNE DI MODENA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/785591-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 01/10/2026 | STAR DIESEL 2001 SRL (01151500426) | 2.200.000,00 € | Italia – Servicios de reparación y mantenimiento de camiones – Lotto 2 - Area Fabriano - SERVIZIO DI MANUTENZIONE DEL PARCO MEZZI OPERATIVI DELLA ANCONAMBIENTE S.P.A.</title>
       <link>https://ted.europa.eu/es/notice/-/detail/695949-2026</link>
       <guid isPermaLink="false">32d088e83e9e46b43a420823f9d98ed543d7b65d0d4e6c51e468d3923b017b12</guid>
@@ -1344,6 +1494,16 @@
       <guid isPermaLink="false">e517efbb17e8b3cd19c91383a915861004ba912dd0ef66baa1da3e69ea82c1be</guid>
       <pubDate>Thu, 01 Oct 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 01/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ARIETE SEGURIDAD S.A., AIME SEGURIDAD S.L., DEPORTES UNIÓN TEMPORAL DE EMPRESAS LEY 18/1982 (U05701396)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 3.304.287,72 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de seguridad – Seguridad y vigilancia en las instalaciones deportivas adscritas a la Dirección General de Deportes&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 787708-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Comunidad de Madrid-Consejería de Cultura, Turismo y Deporte&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/787708-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 01/10/2026 | LD-Event GmbH (DE305301777) | 2.424.714,85 € | Alemania – Servicios de suministro de comidas para otras empresas e instituciones – Cateringdienstleistungen für Flüchtlingsunterkünfte 55523000-2</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/789013-2026</link>
+      <guid isPermaLink="false">22f4493657b20dc4641cff1d27728bea5f1c655afea8d6fe3e0d5ba58d85f9c2</guid>
+      <pubDate>Thu, 01 Oct 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 01/10/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; LD-Event GmbH (DE305301777)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.424.714,85 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Servicios de suministro de comidas para otras empresas e instituciones – Cateringdienstleistungen für Flüchtlingsunterkünfte 55523000-2&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 789013-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Land Berlin, vertreten durch das Landesamt für Flüchtlingsangelegenheiten&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/789013-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -1594,6 +1754,16 @@
       <guid isPermaLink="false">04be4e1597a31235b49509fa174763874b550bc3def9fb0bc856a934aee6f5e7</guid>
       <pubDate>Tue, 29 Sep 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 29/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; TAMAR LAS ARENAS SA (A48239305)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 605.572,58 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de restaurante y de suministro de comidas – Servicio de Restauración en el Centro de Control de Tránsito Aéreo de Madrid&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 758815-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Dirección Económico-Financiera de ENAIRE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/758815-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 29/09/2026 | Surgitech s. r. o. (50197975) | 2.250.900,00 € | Eslovaquia – Equipamiento médico – Chirurgický robotický spinálny navádzací systém s príslušenstvom so správou videosignálov s USG</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/785332-2026</link>
+      <guid isPermaLink="false">35bd2cfb122f0c73aa0b630c438478e9581fee5c8a03cb423ece7ed833a7bf1c</guid>
+      <pubDate>Tue, 29 Sep 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 29/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Surgitech s. r. o. (50197975)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.250.900,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Eslovaquia – Equipamiento médico – Chirurgický robotický spinálny navádzací systém s príslušenstvom so správou videosignálov s USG&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 785332-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Ústredná vojenská nemocnica SNP Ružomberok - FN&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; SVK&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/785332-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -1929,6 +2099,26 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 24/09/2026 | ITURRI, S.A. (A41050113) | 1.494.000,00 € | España – Vehículos de motor para usos especiales – suministro de dieciseis (16) vehículos contra incendios y salvamento con destino al sistema bomberos provincia de sevilla</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/796050-2026</link>
+      <guid isPermaLink="false">28712c44336334139e1d76400d79e5736dde2a464e61bd17fe225bd787bb4187</guid>
+      <pubDate>Thu, 24 Sep 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 24/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ITURRI, S.A. (A41050113)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.494.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Vehículos de motor para usos especiales – suministro de dieciseis (16) vehículos contra incendios y salvamento con destino al sistema bomberos provincia de sevilla&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 796050-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Pleno de la Diputación Provincial de Sevilla&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/796050-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 24/09/2026 | kopfarchitekten GmbH (Tel: 07832/9785-0) | 825.992,00 € | Alemania – Servicios de arquitectura para edificios – VgV ARC Alter Jakob_BEK2</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788880-2026</link>
+      <guid isPermaLink="false">062a01d418a00b0fd38db1509d230b623d1101cf541b9bb5716754426f1c92f2</guid>
+      <pubDate>Thu, 24 Sep 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 24/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; kopfarchitekten GmbH (Tel: 07832/9785-0)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 825.992,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Servicios de arquitectura para edificios – VgV ARC Alter Jakob_BEK2&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788880-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Gemeinde Schutterwald&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788880-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 24/09/2026 | Uniself-Sociedade de Restaurantes Públicos e Privados, SA (501323325) | 555.577,23 € | Portugal – Servicios de cantina y de suministros de comidas desde el exterior – 40039026 - Aquisição de serviços de fornecimento de alimentação a doentes e pessoal da ULSSJ, durante o mês de outubro de 2026 - Pólos HSJ, HSAC e HSM</title>
       <link>https://ted.europa.eu/es/notice/-/detail/741332-2026</link>
       <guid isPermaLink="false">31a4b3de34e36df5f45b4d518595556c66623081157053d87424a015fa4a02fa</guid>
@@ -2014,6 +2204,16 @@
       <guid isPermaLink="false">86e8bb14ba40998a93f8576c22dd2cb76187f68e615ea4dba19ea9306d6b7eb8</guid>
       <pubDate>Wed, 23 Sep 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 23/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Generali Seguros, S.A. (500940231)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.562.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Portugal – Servicios de seguros – Aquisição de apólices de seguros&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 775718-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Município de Tavira&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; PRT&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/775718-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 23/09/2026 | ZVO Energie GmbH (91c38fd3-c48a-46ac-bd4c-b5c5dd65ef74) | 607.682,00 € | Alemania – Gas natural – Erdgasausschreibung 2027/2028/2029 Stadt Isselburg</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/795212-2026</link>
+      <guid isPermaLink="false">5d481c7fd92b923d7d30a1ec8016545adb494dc38c9a7089c99d1436b2f5af7d</guid>
+      <pubDate>Wed, 23 Sep 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 23/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ZVO Energie GmbH (91c38fd3-c48a-46ac-bd4c-b5c5dd65ef74)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 607.682,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Gas natural – Erdgasausschreibung 2027/2028/2029 Stadt Isselburg&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 795212-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Stadt Isselburg, vertreten durch KUBUS Kommunalberatung und Service GmbH&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/795212-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -2314,6 +2514,26 @@
       <guid isPermaLink="false">a4b19ffe7eac178f59db335b88e4411837adf0eb34d14a644d8343690aeb579a</guid>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 21/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Masters in Public B.V. (90517199)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 500.080,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Países Bajos – Servicios de suministro de personal, incluido personal temporal – Senior Adviseur Transformatie &amp;amp; Contracten Waarderingen/ Taxaties - cluster SO&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 654863-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Gemeente Rotterdam&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; NLD&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/654863-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 18/09/2026 | Roche Diagnostics Oy (1947409-7) | 2.944.000,00 € | Finlandia – Azufre – Ventana BenchMark Ultra Plus ja BenchMark Special Stains -laitteiden käyttämien reagenssien ja kulutustarvikkeiden hankinta</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/795637-2026</link>
+      <guid isPermaLink="false">3fe3f51b496a1e2450c4f2512d4f93cb1e9615812b50e2df338ede38b6d92666</guid>
+      <pubDate>Fri, 18 Sep 2026 03:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 18/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Roche Diagnostics Oy (1947409-7)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.944.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Finlandia – Azufre – Ventana BenchMark Ultra Plus ja BenchMark Special Stains -laitteiden käyttämien reagenssien ja kulutustarvikkeiden hankinta&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 795637-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Pohjois-Savon hyvinvointialue&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FIN&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/795637-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 18/09/2026 | Cervi Talotekniikka Oy (2607385-7) / Are Oy (0989493-6) | 600.000,00 € | Finlandia – Servicios de reparación y mantenimiento – Jäähallien, ulkojääkenttien ja -ratojen jäähdytyslaitteiden päivystys-, huolto- ja korjaustyöt 1.10.2026 - 30.9.2028</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788393-2026</link>
+      <guid isPermaLink="false">f3a7dcebb8f5daa0c3967960ec35b111b257d83d31386acee095a13f77599ee9</guid>
+      <pubDate>Fri, 18 Sep 2026 03:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 18/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Cervi Talotekniikka Oy (2607385-7) / Are Oy (0989493-6)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 600.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Finlandia – Servicios de reparación y mantenimiento – Jäähallien, ulkojääkenttien ja -ratojen jäähdytyslaitteiden päivystys-, huolto- ja korjaustyöt 1.10.2026 - 30.9.2028&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788393-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Turun kaupunki&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FIN&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788393-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -3064,6 +3284,16 @@
       <guid isPermaLink="false">7e9f4d123c8c38de5cde3076012bc15c1232dde0001f3c27b47470b54e979cf8</guid>
       <pubDate>Fri, 11 Sep 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 11/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; MARSH (BE0403276906) / Ethias sa (BE0404484654)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 6.850.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Bélgica – Servicios de seguros y pensiones – Insurance in the case of Accident &amp;amp; Natural death of the seconded personnel and accidents at work of the personnel working in Belgium&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 771669-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; European Schools&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; BEL&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/771669-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 11/09/2026 | GENERAL MACHINES TECHNOLOGY SL (B91509281) / PRODEL SA (A28748515) / ABACUS SCCL (B80378409) / MICRO LOG TECNOLOGIA Y SISTEMAS SL (F08226714) / TELEFÓNICA SOLUCIONES DE INFORMÁTICA Y COMUNICACIONES DE ESPAÑA SAU (A78053147) | 7.673.199,20 € | España – Material pedagógico – SUMINISTRO DE EQUIPOS TECNOLÓGICOS (FASE II), NECESARIOS PARA LA INTEGRACIÓN, IMPLANTACIÓN Y DESARROLLO DE CONTENIDOS EN MATERIA DE ROBÓTICA , EN EL ÁMBITO DE EDUCACIÓN PRIMARIA Y SECUNDARIA OBLIGATORIA EN LA COMUNIDAD DE MADRID, EN EJECUCIÓN DEL PROGRAMA CÓDIGO ESCUELA 4.0. (13 LOTES).</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/785988-2026</link>
+      <guid isPermaLink="false">5c997dcdb78a99716d08221d4be6db0182606ed3cd382d6bc56fc4a2f35ba611</guid>
+      <pubDate>Fri, 11 Sep 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 11/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; GENERAL MACHINES TECHNOLOGY SL (B91509281) / PRODEL SA (A28748515) / ABACUS SCCL (B80378409) / MICRO LOG TECNOLOGIA Y SISTEMAS SL (F08226714) / TELEFÓNICA SOLUCIONES DE INFORMÁTICA Y COMUNICACIONES DE ESPAÑA SAU (A78053147)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 7.673.199,20 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Material pedagógico – SUMINISTRO DE EQUIPOS TECNOLÓGICOS (FASE II), NECESARIOS PARA LA INTEGRACIÓN, IMPLANTACIÓN Y DESARROLLO DE CONTENIDOS EN MATERIA DE ROBÓTICA , EN EL ÁMBITO DE EDUCACIÓN PRIMARIA Y SECUNDARIA OBLIGATORIA EN LA COMUNIDAD DE MADRID, EN EJECUCIÓN DEL PROGRAMA CÓDIGO ESCUELA 4.0. (13 LOTES).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 785988-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Consejería de Digitalización&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/785988-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -3849,6 +4079,16 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 02/09/2026 | Linde Gas SIA (40003068518) / Sabiedrība ar ierobežotu atbildību "ELME MESSER L" (40003284675) / Sabiedrība ar ierobežotu atbildību "NMS ELPA" (40003348336) | 3.600.000,00 € | Letonia – Gases medicinales – Medicīnisko un tehnisko gāzu piegāde un balonu noma, gāzes sistēmu rezerves daļas, tehniskā skābekļa un slāpekļa piegāde un tvertņu noma</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788939-2026</link>
+      <guid isPermaLink="false">5bbeab24e90e28f47eec3feff7f7df4aa405f00377560b1fedf5238f0663ce25</guid>
+      <pubDate>Wed, 02 Sep 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 02/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Linde Gas SIA (40003068518) / Sabiedrība ar ierobežotu atbildību &amp;quot;ELME MESSER L&amp;quot; (40003284675) / Sabiedrība ar ierobežotu atbildību &amp;quot;NMS ELPA&amp;quot; (40003348336)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 3.600.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Letonia – Gases medicinales – Medicīnisko un tehnisko gāzu piegāde un balonu noma, gāzes sistēmu rezerves daļas, tehniskā skābekļa un slāpekļa piegāde un tvertņu noma&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788939-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; SIA „Rīgas Austrumu klīniskā universitātes slimnīca”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; LVA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788939-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 02/09/2026 | Kenny Civils and Plant Ltd (577468) | 1.038.516,05 € | Irlanda – Trabajos de construcción – R400 Peat Pilot Scheme 2026</title>
       <link>https://ted.europa.eu/es/notice/-/detail/682524-2026</link>
       <guid isPermaLink="false">f4f3a8f4a6d4d16c012dfeabf12a46c9fd21b2de9fb5a9b7c552ed5f0f0efbad</guid>
@@ -3924,6 +4164,16 @@
       <guid isPermaLink="false">4cb1b1135b6bddff797a818566381a0b02b270b6057db816e278c757da0613c5</guid>
       <pubDate>Tue, 01 Sep 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 01/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ESCRIBANO MECHANICAL &amp;amp; ENGINEERING S.L. (B81927709) / TRC INFORMATICA, S.L. (B79513156)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 54.072.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de mantenimiento de sistemas de comunicaciones – Contratación de un servicio de mantenimiento integral para los despliegues fijos del Sistema Integrado de Vigilancia Exterior (SIVE)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 767196-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Jefatura de Asuntos Económicos de la Guardia Civil&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/767196-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 01/09/2026 | ENGIE - Entreprises &amp; Collectivités (54210765114459) / EDSB l'agence (810 687 236 00010) / Electricité de France - Direction Collectivités Territoires et Solidarité Rhône-Alpes Auvergne (55208131766522) / ENERGIE D’ICI - Union des Producteurs Locaux d’Electricité (821 102 860 00011) / SELFEE (493 175 350 00039) | 3.283.200,00 € | Francia – Electricidad – Fourniture d'énergie - Electricité</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/795748-2026</link>
+      <guid isPermaLink="false">e060dd578ebc7f8b229ddc726b6e8c476ac8b1e8c9a698dc35aca49d61b12358</guid>
+      <pubDate>Tue, 01 Sep 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 01/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ENGIE - Entreprises &amp;amp; Collectivités (54210765114459) / EDSB l&amp;#x27;agence (810 687 236 00010) / Electricité de France - Direction Collectivités Territoires et Solidarité Rhône-Alpes Auvergne (55208131766522) / ENERGIE D’ICI - Union des Producteurs Locaux d’Electricité (821 102 860 00011) / SELFEE (493 175 350 00039)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 3.283.200,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Francia – Electricidad – Fourniture d&amp;#x27;énergie - Electricité&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 795748-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Ville d&amp;#x27;Ambérieu en Bugey / Communauté de Communes de la Plaine de l&amp;#x27;Ain&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FRA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/795748-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -4399,6 +4649,26 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 25/08/2026 | MONELEG SL (B11036787) | 543.000,00 € | España – Servicios de mantenimiento de alumbrado público de calles – Servicio de mantenimiento, conservación y mejoras de las instalaciones de alumbrado público y del sistema de telegestión municipal de Chiclana de la Frontera.</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/788624-2026</link>
+      <guid isPermaLink="false">fb18f26cce4bc425415252cb5feb79043f9da40e7e83b29747c187de5aedf90b</guid>
+      <pubDate>Tue, 25 Aug 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 25/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; MONELEG SL (B11036787)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 543.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de mantenimiento de alumbrado público de calles – Servicio de mantenimiento, conservación y mejoras de las instalaciones de alumbrado público y del sistema de telegestión municipal de Chiclana de la Frontera.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 788624-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Pleno del Ayuntamiento de Chiclana de la Frontera&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/788624-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 25/08/2026 | Daimler Truck AG (DE321281771) / FAUN Umwelttechnik GmbH &amp; Co. KG (DE177881176) | 670.218,00 € | Alemania – Vehículos para desperdicios – Lieferung 3 neue Mini-Abfallsammelfahrzeuge</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/789276-2026</link>
+      <guid isPermaLink="false">dcdfe4cea80d09417abc6de6dfb35cef53393a12ea00db9828d9d525946ffd86</guid>
+      <pubDate>Tue, 25 Aug 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 25/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Daimler Truck AG (DE321281771) / FAUN Umwelttechnik GmbH &amp;amp; Co. KG (DE177881176)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 670.218,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Vehículos para desperdicios – Lieferung 3 neue Mini-Abfallsammelfahrzeuge&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 789276-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Magistrat der Stadt Kassel&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/789276-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 25/08/2026 | MULTIMAC HITO INNOVATION, S.A. (500685908) | 2.247.424,64 € | Portugal – Utilidades de paquetes de software – (DAG) AQUISIÇÃO DE SOLUÇÃO DE BACKUPS E DISASTER RECOVERY PARA INFRAESTRUTURAS E DADOS - PILAR 1 - REFORMA E MODERNIZAÇÃO DA REDE DE DADOS DA SAÚDE (PRR) (20260265)</title>
       <link>https://ted.europa.eu/es/notice/-/detail/657079-2026</link>
       <guid isPermaLink="false">6f0e88a0cb041c2d169428e2cfa714a67a18cbfc8903767bc1b6067d3203b1c6</guid>
@@ -4599,6 +4869,16 @@
       <category>Más de 500.000 euros</category>
     </item>
     <item>
+      <title>ADJUDICADA UE | 20/08/2026 | ESPERIDES SRL (01657060933) / DITTA CAMILLO FASOLO E C. S.A.S. (00203130281) / Agriluce srl (01011270285) / RICCI SRL FORNITURE ALIMENTARI (02182570396) / ROSSI GIANTS SRL (02256480241) | 1.104.940,50 € | Italia – Productos de origen animal, carne y productos cárnicos – GARA A PROCEDURA APERTA PER L'AFFIDAMENTO DELLA FORNITURA E CONSEGNA DI DERRATE ALIMENTARI PER IL SERVIZIO DI REFEZIONE SCOLASTICA NEL TERRITORIO DEL COMUNE DI VICENZA PER IL PERIODO 01/08/2026 - 31/07/2028 (ANNI SCOLASTICI 2026/2027 E 2027/2028) CON OPZIONE DI PROROGA DI ULTERIORI DUE ANNI,[SUDDIVISA IN 6 LOTTI - CPV VARI]</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/795535-2026</link>
+      <guid isPermaLink="false">991aa942348e269c8d30b49ca70f406bcc359f8734b125f747126c954ee38735</guid>
+      <pubDate>Thu, 20 Aug 2026 02:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 20/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ESPERIDES SRL (01657060933) / DITTA CAMILLO FASOLO E C. S.A.S. (00203130281) / Agriluce srl (01011270285) / RICCI SRL FORNITURE ALIMENTARI (02182570396) / ROSSI GIANTS SRL (02256480241)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.104.940,50 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Productos de origen animal, carne y productos cárnicos – GARA A PROCEDURA APERTA PER L&amp;#x27;AFFIDAMENTO DELLA FORNITURA E CONSEGNA DI DERRATE ALIMENTARI PER IL SERVIZIO DI REFEZIONE SCOLASTICA NEL TERRITORIO DEL COMUNE DI VICENZA PER IL PERIODO 01/08/2026 - 31/07/2028 (ANNI SCOLASTICI 2026/2027 E 2027/2028) CON OPZIONE DI PROROGA DI ULTERIORI DUE ANNI,[SUDDIVISA IN 6 LOTTI - CPV VARI]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 795535-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Città di Vicenza - Servizio Appalti [S036]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/795535-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
       <title>ADJUDICADA UE | 20/08/2026 | PTTEX, LDA (514863471) | 22.131.905,00 € | Portugal – Ropa de hospital – Aquisição de fardamento hospitalar, no ano de 2026, para a Unidade Local de Saúde de Amadora/Sintra (ULSASI), incluindo o fornecimento dos diversos artigos de vestuário necessários ao exercício das atividades hospitalares, conforme especificações técnicas e condições contratuais definidas nos respetivos anexos do procedimento.</title>
       <link>https://ted.europa.eu/es/notice/-/detail/701080-2026</link>
       <guid isPermaLink="false">de557c8b191ddf8f6ea906b4d657ccca22b8f68ba4a65606f1cbdb45897458fd</guid>
@@ -4724,286 +5004,6 @@
       <guid isPermaLink="false">d894e0db92177b9d0b3dd6162fb6a554396b0311d1fc4dcbfbc483f978efd4ec</guid>
       <pubDate>Tue, 18 Aug 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 18/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Imprensa Nacional-Casa da Moeda, S. A. (INCM) (500792887)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.236.891,23 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Portugal – Servicios de limpieza – Aquisição de Serviços de Higiene e Limpeza para as diversas instalações da Faculdade de Medicina da Universidade de Lisboa (FMUL)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 674951-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Faculdade de Medicina Universidade de Lisboa&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; PRT&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/674951-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 17/08/2026 | Fiedler GmbH (HRB 120378) | 2.029.506,71 € | Alemania – Trabajos de construcción de edificios relacionados con la salud – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel - Malerarbeiten</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/654889-2026</link>
-      <guid isPermaLink="false">a1612f955519b04a22a3ab7c4490542e647e8df76681be655bc912750958eaf1</guid>
-      <pubDate>Mon, 17 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 17/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Fiedler GmbH (HRB 120378)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.029.506,71 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Trabajos de construcción de edificios relacionados con la salud – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel - Malerarbeiten&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 654889-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Heidekreis-Klinikum gGmbH&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/654889-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 17/08/2026 | MBM-GROUP, a.s. (36740519) | 4.413.387,70 € | Eslovaquia – Trabajos de construcción – Rekonštrukcia mosta ev. č. R1-018 Váhovce, ľavý most</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/721458-2026</link>
-      <guid isPermaLink="false">7d01ec26f62a7e99740ba664e15d44cecf4c94894b539e2d9a2901f9cba87139</guid>
-      <pubDate>Mon, 17 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 17/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; MBM-GROUP, a.s. (36740519)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 4.413.387,70 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Eslovaquia – Trabajos de construcción – Rekonštrukcia mosta ev. č. R1-018 Váhovce, ľavý most&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 721458-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Národná diaľničná spoločnosť, a.s.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; SVK&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/721458-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 13/08/2026 | Contenur SL (B82806738) / HG POLIESTER NALON SL (B33555780) | 631.833,60 € | España – Servicios de reparación y mantenimiento de mobiliario – Servicios de mantenimiento de contenedores de recogida selectiva de COGERSA</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/642779-2026</link>
-      <guid isPermaLink="false">561e574bccdf844791319a38806ae71d2916b45c3675f7317007e12c4d2ccf1e</guid>
-      <pubDate>Thu, 13 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Contenur SL (B82806738) / HG POLIESTER NALON SL (B33555780)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 631.833,60 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de reparación y mantenimiento de mobiliario – Servicios de mantenimiento de contenedores de recogida selectiva de COGERSA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 642779-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Consejo de Administración de la Compañía para la Gestión de Residuos Sólidos en Asturias S.A.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/642779-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 13/08/2026 | LT01 Suministros Industriales Incomer SL (A-79486833) / LT02 ELECNOR SERVICIOS Y PROYECTOS S.A.U. | 1.668.889,60 € | España – Ferretería – SUMINISTRO DE MATERIAL DE DROGUERÍA Y FERRETERÍA Y DE MATERIAL ELÉCTRICO PARA DIVERSAS INSTALACIONES DE CANAL DE ISABEL II, S.A., M.P.</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/660875-2026</link>
-      <guid isPermaLink="false">57ce885515f009a721ddcee99787f3f7a781357db8a8b8b750fc07645532abb9</guid>
-      <pubDate>Thu, 13 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; LT01 Suministros Industriales Incomer SL (A-79486833) / LT02 ELECNOR SERVICIOS Y PROYECTOS S.A.U.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.668.889,60 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Ferretería – SUMINISTRO DE MATERIAL DE DROGUERÍA Y FERRETERÍA Y DE MATERIAL ELÉCTRICO PARA DIVERSAS INSTALACIONES DE CANAL DE ISABEL II, S.A., M.P.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 660875-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; CANAL DE ISABEL II, S.A. M.P.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/660875-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 13/08/2026 | EURORISTORAZIONE S.R.L. (01998810244) | 1.644.145,50 € | Italia – Servicios de suministro de comidas para escuelas – Procedura aperta per l&amp;#8217;affidamento del servizio di ristorazione scolastica e pasti sociali per il comune di Mussolente (VI) - CIG BC6BB4E2D2</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/669449-2026</link>
-      <guid isPermaLink="false">5030ddc660993734673bfdec05fa71ef6b7bf4f6317b1f3a72fd35eadff68e3c</guid>
-      <pubDate>Thu, 13 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; EURORISTORAZIONE S.R.L. (01998810244)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.644.145,50 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de suministro de comidas para escuelas – Procedura aperta per l&amp;amp;#8217;affidamento del servizio di ristorazione scolastica e pasti sociali per il comune di Mussolente (VI) - CIG BC6BB4E2D2&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 669449-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Federazione dei Comuni del Camposampierese&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/669449-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 13/08/2026 | COMFORTA TEXTIL SERVIS, s.r.o. (44798695) / CIBEKA s. r. o. (2022834264) | 518.830,00 € | Eslovaquia – Servicios de lavado y limpieza en seco – Pranie a chemické čistenie 2026</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/686154-2026</link>
-      <guid isPermaLink="false">64ad9d253f51e51b76d0013db4a266bdf94eba3b57676b3dc757d8b290e74dc7</guid>
-      <pubDate>Thu, 13 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; COMFORTA TEXTIL SERVIS, s.r.o. (44798695) / CIBEKA s. r. o. (2022834264)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 518.830,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Eslovaquia – Servicios de lavado y limpieza en seco – Pranie a chemické čistenie 2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 686154-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Ministerstvo vnútra Slovenskej republiky&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; SVK&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/686154-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 13/08/2026 | Recrytera (02743090694) | 1.000.000,00 € | Italia – Servicios de centros de evaluación para selección de personal – Piattaforma concorsi</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/692133-2026</link>
-      <guid isPermaLink="false">f8b140ab1bf53a074599c3be9c042320dc42e4503b22845dacd2011073d603da</guid>
-      <pubDate>Thu, 13 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 13/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Recrytera (02743090694)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.000.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de centros de evaluación para selección de personal – Piattaforma concorsi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 692133-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; ASL Roma 5&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/692133-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 12/08/2026 | GOPA WORLDWIDE CONSULTANTS GMBH (DE314357310) / ERNST &amp; YOUNG BUSINESS ADVISORY SERVICES (LU20022409612) | 5.582.282,00 € | Bangladés – Servicios de investigación y desarrollo y servicios de consultoría conexos – Technical Assistance to Public Finance Management Reforms in Bangladesh</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/766327-2026</link>
-      <guid isPermaLink="false">4e596f12744f538f41fc7893040bb0b3855371cea4701a4d3a6e3b2e2f579448</guid>
-      <pubDate>Wed, 12 Aug 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; GOPA WORLDWIDE CONSULTANTS GMBH (DE314357310) / ERNST &amp;amp; YOUNG BUSINESS ADVISORY SERVICES (LU20022409612)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 5.582.282,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Bangladés – Servicios de investigación y desarrollo y servicios de consultoría conexos – Technical Assistance to Public Finance Management Reforms in Bangladesh&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 766327-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; European Commission, INTPA - International Partnerships&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; BGD&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/766327-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 12/08/2026 | SIA "ABC pharma" (40103731414) | 1.600.000,00 € | Letonia – Productos farmacéuticos – "Medikamentu piegāde"</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/657154-2026</link>
-      <guid isPermaLink="false">398f901a28bb293cccb4987062bd0cffbb59c0e533c1564ebc57783373cc777f</guid>
-      <pubDate>Wed, 12 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SIA &amp;quot;ABC pharma&amp;quot; (40103731414)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.600.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Letonia – Productos farmacéuticos – &amp;quot;Medikamentu piegāde&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 657154-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Sabiedrība ar ierobežotu atbildību &amp;quot;Jēkabpils reģionālā slimnīca&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; LVA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/657154-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 12/08/2026 | COR.EL S.R.L. (02274940929) / comoli, ferrari &amp; c (01011860945) / ELCOM - DISTRIBUZIONE S.R.L. (00123060030) | 2.400.000,00 € | Italia – Artículos eléctricos – fornitura di materiale elettrico ed elettronico vario</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/715684-2026</link>
-      <guid isPermaLink="false">69f75a312630cf2903ae6c1e01b062a8e705ca32443a5a18c2a64fbe999817d8</guid>
-      <pubDate>Wed, 12 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; COR.EL S.R.L. (02274940929) / comoli, ferrari &amp;amp; c (01011860945) / ELCOM - DISTRIBUZIONE S.R.L. (00123060030)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.400.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Artículos eléctricos – fornitura di materiale elettrico ed elettronico vario&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 715684-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; EURO.PA SERVICE SRL&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/715684-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 12/08/2026 | LADISA SRL (05282230720) | 1.137.500,00 € | Italia – Servicios de suministro de comidas para escuelas – Procedura aperta sopra-soglia comunitaria per l’affidamento del SERVIZIO DI RISTORAZIONE SCOLASTICA A RIDOTTO IMPATTO AMBIENTALE periodo dal 01/09/2026 al 31/08/2030 ed eventuale proroga per il triennio 01/09/2030- 31/08/2033 – COMUNE DI SAN GILLIO</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/737494-2026</link>
-      <guid isPermaLink="false">3de133dcb77cf95107710fe102a7ebb2cccc73c2afbb39b537f020f19e73ea9b</guid>
-      <pubDate>Wed, 12 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; LADISA SRL (05282230720)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.137.500,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de suministro de comidas para escuelas – Procedura aperta sopra-soglia comunitaria per l’affidamento del SERVIZIO DI RISTORAZIONE SCOLASTICA A RIDOTTO IMPATTO AMBIENTALE periodo dal 01/09/2026 al 31/08/2030 ed eventuale proroga per il triennio 01/09/2030- 31/08/2033 – COMUNE DI SAN GILLIO&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 737494-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; C.U.C. Unione Montana di Comuni delle Valli di Lanzo, Ceronda e Casternone&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/737494-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 12/08/2026 | Conor Phelan Construction Limited (625332) | 1.220.064,72 € | Irlanda – Trabajos de construcción de inmuebles – WCCC25 161 Tramore Water Activity Centre</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/692317-2026</link>
-      <guid isPermaLink="false">43b71d8f4f8768127078487eea3f63f45002775732ac58da93774c74197ca280</guid>
-      <pubDate>Wed, 12 Aug 2026 01:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Conor Phelan Construction Limited (625332)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.220.064,72 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Irlanda – Trabajos de construcción de inmuebles – WCCC25 161 Tramore Water Activity Centre&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 692317-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Waterford City and County Council_103683&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; IRL&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/692317-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 12/08/2026 | A.H. Vrij Groen, Grond en Infra B.V. (27060219) | 8.000.000,00 € | Países Bajos – Limpieza y tratamiento de terrenos – Grondleveringen- en acceptaties</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/695909-2026</link>
-      <guid isPermaLink="false">3b3e9bdb90afdf1a6b67048e314eef6762027897d565a13973afc17dbe25887a</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 12/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; A.H. Vrij Groen, Grond en Infra B.V. (27060219)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 8.000.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Países Bajos – Limpieza y tratamiento de terrenos – Grondleveringen- en acceptaties&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 695909-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Gemeente Den Haag&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; NLD&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/695909-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 11/08/2026 | ΜΕΛΛΟΣ ΕΥΑΓΓΕΛΟΣ ΤΟΥ ΙΩΑΝΝΗ (045855058) / GANDOIL ΛΙΠΑΝΤΙΚΑ ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ (800497675) | 550.990,53 € | Grecia – Combustible para motores diésel – ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ ΚΑΙ ΛΙΠΑΝΤΙΚΩΝ</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/665688-2026</link>
-      <guid isPermaLink="false">182370fa5ba567bd6983bba936c4b6502d15833c7a18b627e29b8fffa18f2d24</guid>
-      <pubDate>Tue, 11 Aug 2026 03:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 11/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ΜΕΛΛΟΣ ΕΥΑΓΓΕΛΟΣ ΤΟΥ ΙΩΑΝΝΗ (045855058) / GANDOIL ΛΙΠΑΝΤΙΚΑ ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ (800497675)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 550.990,53 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Grecia – Combustible para motores diésel – ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ ΚΑΙ ΛΙΠΑΝΤΙΚΩΝ&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 665688-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; ΔΗΜΟΣ ΤΡΟΙΖΗΝΙΑΣ-ΜΕΘΑΝΩΝ&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; GRC&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/665688-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 11/08/2026 | Sabiedrība ar ierobežotu atbildību "Vianova" (40103387753) | 2.649.608,57 € | Letonia – Trabajos de construcción de carreteras – Krastupes ielas pārbūve</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/679876-2026</link>
-      <guid isPermaLink="false">1d262b40114cdfa9762fe96d1ae82d458ccd093f5fc2e09a96eeafdc65b0a584</guid>
-      <pubDate>Tue, 11 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 11/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Sabiedrība ar ierobežotu atbildību &amp;quot;Vianova&amp;quot; (40103387753)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.649.608,57 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Letonia – Trabajos de construcción de carreteras – Krastupes ielas pārbūve&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 679876-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Ādažu novada pašvaldība&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; LVA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/679876-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 11/08/2026 | PKE Electronics GmbH (488160h) | 2.871.429,12 € | Austria – Equipo multimedia – MCM 301005-AVM-AV-Medien</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/712430-2026</link>
-      <guid isPermaLink="false">98c0fd336d260071b46e6100cba2b61004a859fe22ed0996e424bd04b849f2f3</guid>
-      <pubDate>Tue, 11 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 11/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; PKE Electronics GmbH (488160h)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.871.429,12 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Austria – Equipo multimedia – MCM 301005-AVM-AV-Medien&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 712430-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Medizinische Universität Wien&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; AUT&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/712430-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | Finncont Oy (1740702-6) | 878.400,00 € | Finlandia – Contenedores móviles para usos especiales – Siirrettävät polttoainekontit</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/768554-2026</link>
-      <guid isPermaLink="false">cfcd11e8950ba29066ec040da7a767c35a518fbb369deb5f500441763ecee873</guid>
-      <pubDate>Mon, 10 Aug 2026 03:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Finncont Oy (1740702-6)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 878.400,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Finlandia – Contenedores móviles para usos especiales – Siirrettävät polttoainekontit&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 768554-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Rajavartiolaitos&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FIN&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/768554-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | Teira Finland Oy (0947000-9) / RP-Karmi Oy (0356917-1) / NK Tekniikka Oy (2952184-6) / Putkihanke Oy (3427476-3) / Are Oy (0989493-6) | 5.193.200,00 € | Finlandia – Trabajos de construcción – Urakkatarjouspyyntö uusi päiväkoti Nurmes</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/763110-2026</link>
-      <guid isPermaLink="false">162fa464a0105c40789b2a8ee4b8958262cf32e290b37d9b92405eb3be6036e3</guid>
-      <pubDate>Mon, 10 Aug 2026 03:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Teira Finland Oy (0947000-9) / RP-Karmi Oy (0356917-1) / NK Tekniikka Oy (2952184-6) / Putkihanke Oy (3427476-3) / Are Oy (0989493-6)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 5.193.200,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Finlandia – Trabajos de construcción – Urakkatarjouspyyntö uusi päiväkoti Nurmes&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 763110-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Nurmeksen kaupunki&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FIN&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/763110-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | Latvijas-Lietuvas kopuzņēmums "Viadukts" SIA (40003030420) / SIA "BALTIJAS BŪVE" (40103539308) | 7.205.537,70 € | Letonia – Trabajos de construcción – Vienības tilta pāri Daugavas upei pārbūve, Daugavpilī</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/666248-2026</link>
-      <guid isPermaLink="false">5c671e516ff220058116f40e6ea6bab710910a83ba36bd7abeafaf6d08a4eb68</guid>
-      <pubDate>Mon, 10 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Latvijas-Lietuvas kopuzņēmums &amp;quot;Viadukts&amp;quot; SIA (40003030420) / SIA &amp;quot;BALTIJAS BŪVE&amp;quot; (40103539308)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 7.205.537,70 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Letonia – Trabajos de construcción – Vienības tilta pāri Daugavas upei pārbūve, Daugavpilī&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 666248-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Daugavpils valstspilsētas pašvaldība&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; LVA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/666248-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | Bietigheimer Gartengestaltung GmbH (DE222017677) | 585.536,34 € | Alemania – Trabajos de paisajismo – Umfahrung West (N), Freianlagen (Q)</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/695869-2026</link>
-      <guid isPermaLink="false">d27bd2d55a3268a58643e270fb706e0b71afa8790d45586a58774219bafee5d1</guid>
-      <pubDate>Mon, 10 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Bietigheimer Gartengestaltung GmbH (DE222017677)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 585.536,34 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Trabajos de paisajismo – Umfahrung West (N), Freianlagen (Q)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 695869-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Klinikum Schloss Winnenden&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/695869-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | Siemens Healthcare d.o.o. (97824531898) | 1.596.510,32 € | Croacia – Servicios de reparación y mantenimiento de equipos médicos – USLUGA CJELOVITOG ODRŽAVANJA KAPITALNIH MEDICINSKIH UREĐAJA PROIZVOĐAČA "SIEMENS HEALTHINEERS " KOJI SU U UPOTREBI U KBC-u OSIJEK</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/738212-2026</link>
-      <guid isPermaLink="false">019f69063e6bfaf531d620a571cfe2f273afc06aaa771ac91f0a54b86aea6ee1</guid>
-      <pubDate>Mon, 10 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Siemens Healthcare d.o.o. (97824531898)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.596.510,32 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Croacia – Servicios de reparación y mantenimiento de equipos médicos – USLUGA CJELOVITOG ODRŽAVANJA KAPITALNIH MEDICINSKIH UREĐAJA PROIZVOĐAČA &amp;quot;SIEMENS HEALTHINEERS &amp;quot; KOJI SU U UPOTREBI U KBC-u OSIJEK&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 738212-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Klinički bolnički centar Osijek&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; HRV&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/738212-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | ABEX EXCELENCIA ROBÓTICA, S.L (B87406799) | 7.639.869,85 € | España – Equipamiento médico – AM Nº 4003/2025, Nº SIGLO 902/2025 CONTR. 2026-53585 (CCA: +6.+QJI758 ) CONTR CBAM 2026 329392, CON LA EMPRESA IABEX EXCELENCIA ROBÓTICA, S.L</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/755940-2026</link>
-      <guid isPermaLink="false">f3d5c36e217f482ab3b960b95629437f16346162883aad200b1ffb4a52ed5941</guid>
-      <pubDate>Mon, 10 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; ABEX EXCELENCIA ROBÓTICA, S.L (B87406799)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 7.639.869,85 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Equipamiento médico – AM Nº 4003/2025, Nº SIGLO 902/2025 CONTR. 2026-53585 (CCA: +6.+QJI758 ) CONTR CBAM 2026 329392, CON LA EMPRESA IABEX EXCELENCIA ROBÓTICA, S.L&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 755940-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Servicio Andaluz de Salud. Hospital Universitario Puerta del Mar&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/755940-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | DWF 360 Limited (03556829) | 1.099.200,00 € | Irlanda – Paquetes de software y sistemas de información – 9315 Claims Management System</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/641436-2026</link>
-      <guid isPermaLink="false">8640bb8daf18ed6e768f6986378379787d04c8a1e499d7c7a1034d7afb265e38</guid>
-      <pubDate>Mon, 10 Aug 2026 01:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; DWF 360 Limited (03556829)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.099.200,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Irlanda – Paquetes de software y sistemas de información – 9315 Claims Management System&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 641436-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Coras Iompair Eireann (CIE Utility)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; IRL&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/641436-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 10/08/2026 | Kenny Civils and Plant Ltd (577468) | 1.465.508,75 € | Irlanda – Trabajos de construcción – Proposed R441 Road Re-Alignment Works at Monasteroris, Edenderry, County Offaly</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/679666-2026</link>
-      <guid isPermaLink="false">b911882287faac56b133b9d79dd45c2fcb7fe2f0f4e9ba3cb36bab94143b40de</guid>
-      <pubDate>Mon, 10 Aug 2026 01:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 10/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Kenny Civils and Plant Ltd (577468)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.465.508,75 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Irlanda – Trabajos de construcción – Proposed R441 Road Re-Alignment Works at Monasteroris, Edenderry, County Offaly&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 679666-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Offaly County Council_448&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; IRL&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/679666-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 07/08/2026 | FUNDACION ASPRONA LABORAL (G02473882) | 800.266,17 € | España – Servicios de conserjería – Servicio de conserjería en Centro Socio Culturales en Albacete y Barrios Rurales o pedanías, dependientes del Ayuntamiento de Albacete, reservado a Centros Especiales de Empleo de Iniciativa Social o a Entidades de Inserción, conforme a lo establecido en la Disposición Adicional 4 de la LCSP. Exp. 149-2025</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/651221-2026</link>
-      <guid isPermaLink="false">2b80f56fc2196994c5d5af5f70fb2d335ef64ff8703d52e2798ab3c1425ec740</guid>
-      <pubDate>Fri, 07 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 07/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; FUNDACION ASPRONA LABORAL (G02473882)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 800.266,17 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de conserjería – Servicio de conserjería en Centro Socio Culturales en Albacete y Barrios Rurales o pedanías, dependientes del Ayuntamiento de Albacete, reservado a Centros Especiales de Empleo de Iniciativa Social o a Entidades de Inserción, conforme a lo establecido en la Disposición Adicional 4 de la LCSP. Exp. 149-2025&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 651221-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Junta de Gobierno del Ayuntamiento de Albacete&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/651221-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 07/08/2026 | PS "SP Būvniecība" (40203705117) | 13.059.168,61 € | Letonia – Trabajos de construcción – Apvienotā projektēšana, būvdarbi un autoruzraudzība objektā “Ķekavas vidusskolas sporta halles jaunbūve”</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/749526-2026</link>
-      <guid isPermaLink="false">4545e8f4a6fb7c7a020275175fffd9ad2b6478f5a67a0023e0877583f2910653</guid>
-      <pubDate>Fri, 07 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 07/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; PS &amp;quot;SP Būvniecība&amp;quot; (40203705117)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 13.059.168,61 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Letonia – Trabajos de construcción – Apvienotā projektēšana, būvdarbi un autoruzraudzība objektā “Ķekavas vidusskolas sporta halles jaunbūve”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 749526-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Ķekavas novada pašvaldība&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; LVA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/749526-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 07/08/2026 | SIA "A.MEDICAL" (40103599415) / UAB AmberCell Solutions (302591590) / SIA "Arbor Medical Korporācija" (40003547099) / Sabiedrība ar ierobežotu atbildību "B.BRAUN MEDICAL" (40003277955) / UAB “Barameda” (303304004) | 1.900.000,00 € | Letonia – Material médico fungible – Individuālās aizsardzības līdzekļi</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/751634-2026</link>
-      <guid isPermaLink="false">06c59f00ab5d4da3a2e56538db5318122094fc4f18c01ed39585c7cb028b19b4</guid>
-      <pubDate>Fri, 07 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 07/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SIA &amp;quot;A.MEDICAL&amp;quot; (40103599415) / UAB AmberCell Solutions (302591590) / SIA &amp;quot;Arbor Medical Korporācija&amp;quot; (40003547099) / Sabiedrība ar ierobežotu atbildību &amp;quot;B.BRAUN MEDICAL&amp;quot; (40003277955) / UAB “Barameda” (303304004)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.900.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Letonia – Material médico fungible – Individuālās aizsardzības līdzekļi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 751634-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Valsts sabiedrība ar ierobežotu atbildību &amp;quot;Paula Stradiņa klīniskā universitātes slimnīca&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; LVA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/751634-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 06/08/2026 | C.S.S.A. Soc. Coop. A r.l. (01898930274) | 3.337.793,26 € | Italia – Servicios de transporte por carretera – SERVIZIO DI TRASPORTO PERSONE IN TRATTAMENTO EMODIALITICO PER I DISTRETTI DELL’AZIENDA ULSS 3 SERENISSIMA, UNITAMENTE AI SERVIZI DI TRASPORTO SANITARIO PER IL LIDO DI VENEZIA E TRASPORTO PER IL CENTRO DI SALUTE MENTALE (CSM) DEL DISTRETTO DI CHIOGGIA-CAVARZERE-CONA</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/658667-2026</link>
-      <guid isPermaLink="false">c2f19773f5d04979797c231b51085ed70a6b7694ad17aa39a194a1ce78f9e359</guid>
-      <pubDate>Thu, 06 Aug 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 06/08/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; C.S.S.A. Soc. Coop. A r.l. (01898930274)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 3.337.793,26 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de transporte por carretera – SERVIZIO DI TRASPORTO PERSONE IN TRATTAMENTO EMODIALITICO PER I DISTRETTI DELL’AZIENDA ULSS 3 SERENISSIMA, UNITAMENTE AI SERVIZI DI TRASPORTO SANITARIO PER IL LIDO DI VENEZIA E TRASPORTO PER IL CENTRO DI SALUTE MENTALE (CSM) DEL DISTRETTO DI CHIOGGIA-CAVARZERE-CONA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 658667-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; AZIENDA ULSS N. 3 SERENISSIMA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/658667-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
