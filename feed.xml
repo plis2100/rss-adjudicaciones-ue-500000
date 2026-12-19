@@ -5,7 +5,7 @@
     <link>https://ted.europa.eu/es/advanced-search</link>
     <description>Adjudicaciones publicadas en TED con fecha, adjudicatario e importe igual o superior a 500.000 euros.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:15:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:21:36 +0000</lastBuildDate>
     <ttl>300</ttl>
     <atom:link href="https://raw.githubusercontent.com/plis2100/rss-adjudicaciones-ue-500000/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -534,6 +534,16 @@
       <guid isPermaLink="false">e714b4321ec4bf6d3c597dc806e7fcfed1a03f01bd3447ccad4181667da9ce56</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 20/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; SUD EST ASSAINISSEMENT (33140593600252)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 8.000.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Francia – Servicios relacionados con desperdicios y residuos – Réception, transport et traitement des encombrants du bassin cannois&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 865496-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Syndicat Mixte d&amp;#x27;Elimination des Déchets du Moyen Pays (06)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FRA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/865496-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 20/11/2026 | UNISYS BELGIUM (BE0405914514) | 23.002.375,00 € | Bélgica – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – PROSERV DPS Competition 0081 DIGIT A.3 IT Professional Services for Decision-Making and Workflow Management Platform - DECIDE - Profile Based Proserv</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/868796-2026</link>
+      <guid isPermaLink="false">9cebb18d06432fbd55fef198caf62087431d8906d4b20514bd0475f76ad1d166</guid>
+      <pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 20/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; UNISYS BELGIUM (BE0405914514)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 23.002.375,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Bélgica – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – PROSERV DPS Competition 0081 DIGIT A.3 IT Professional Services for Decision-Making and Workflow Management Platform - DECIDE - Profile Based Proserv&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 868796-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; European Commission, DG DIGIT - Digital Services&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; BEL&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/868796-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -1424,6 +1434,16 @@
       <guid isPermaLink="false">8cbf8ed9b210b38d6425b825e992e10a4ca20bf1eeff451d2a453330496794e3</guid>
       <pubDate>Wed, 04 Nov 2026 01:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 04/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; LIBRAIRIE LIVREVOU (105258693) / SARL PORGAL (453963134) / L&amp;#x27;ALINEA (910099167) / CESAME (479032187) / ELKARLANEAN (377803457)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 544.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Francia – Libros para biblioteca – Fourniture de livres non scolaires pour la ville d&amp;#x27;Anglet&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 869130-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Ville d&amp;#x27;Anglet&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; FRA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/869130-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ADJUDICADA UE</category>
+      <category>Contratación pública</category>
+      <category>Más de 500.000 euros</category>
+    </item>
+    <item>
+      <title>ADJUDICADA UE | 04/11/2026 | VITEN SEGURIDAD, S.L. (B83744680) | 3.811.500,00 € | España – Servicios de seguridad – VIGILANCIA Y SEGURIDAD EN LAS OFICINAS DE EMPLEO DE LA CONSEJERÍA DE ECONOMIA, HACIENDA Y EMPLEO DE LA COMUNIDAD DE MADRID</title>
+      <link>https://ted.europa.eu/es/notice/-/detail/869774-2026</link>
+      <guid isPermaLink="false">6368ccd07ee1bb889f3d28e6068cdccd341c037083418ebce42da6f5a9a4b94d</guid>
+      <pubDate>Wed, 04 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 04/11/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; VITEN SEGURIDAD, S.L. (B83744680)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 3.811.500,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; España – Servicios de seguridad – VIGILANCIA Y SEGURIDAD EN LAS OFICINAS DE EMPLEO DE LA CONSEJERÍA DE ECONOMIA, HACIENDA Y EMPLEO DE LA COMUNIDAD DE MADRID&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 869774-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Consejería de Economía, Hacienda y Empleo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ESP&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/869774-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
@@ -4984,26 +5004,6 @@
       <guid isPermaLink="false">555c72e7f6a442238cc35347e1a7c87be45ee0f648e1d7a27303c873a3a21e15</guid>
       <pubDate>Wed, 23 Sep 2026 02:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 23/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; LLOYD&amp;#x27;S INSURANCE COMPANY S.A. (10548370963)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 2.200.000,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de seguros – PROCEDURA APERTA CON CRITERIO DI AGGIUDICAZIONE OEPV AI SENSI DEGLI ART. 71 E 108 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DELLA COPERTURA ASSICURATIVA RESPONSABILITA CIVILE VERSO TERZI E LAVORATORI (RCT/&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 660459-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; COMUNE DI RICCIONE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/660459-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 23/09/2026 | Klas Service S.r.l. (02953701204) | 1.008.019,20 € | Italia – Servicios de cantina – servizio di Refezione scolastica per gli anni scolastici 2026/2027 e 2027/2028 – Comune di Sessa Aurunca (CE)</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/659976-2026</link>
-      <guid isPermaLink="false">b4d26ce85c3f28e7c21880f33ab2419362ddb956929b5e30b603932ec2d31f01</guid>
-      <pubDate>Wed, 23 Sep 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 23/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Klas Service S.r.l. (02953701204)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.008.019,20 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Italia – Servicios de cantina – servizio di Refezione scolastica per gli anni scolastici 2026/2027 e 2027/2028 – Comune di Sessa Aurunca (CE)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 659976-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; COMUNE DI SESSA AURUNCA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; ITA&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/659976-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
-      <category>ADJUDICADA UE</category>
-      <category>Contratación pública</category>
-      <category>Más de 500.000 euros</category>
-    </item>
-    <item>
-      <title>ADJUDICADA UE | 23/09/2026 | Nagarro (LHH-DL) | 1.342.850,00 € | Alemania – Paquetes de software y sistemas de información – Nachbeauftragungen im Umstellungsprojekt S/4 HANA</title>
-      <link>https://ted.europa.eu/es/notice/-/detail/697569-2026</link>
-      <guid isPermaLink="false">2a56cc50e7a804320e68715f8f90a9b16b8977adb15d4ffc06b72c59ccf2d38f</guid>
-      <pubDate>Wed, 23 Sep 2026 02:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Estado:&lt;/strong&gt; ADJUDICADA UE&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Fecha de adjudicación:&lt;/strong&gt; 23/09/2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Adjudicatario:&lt;/strong&gt; Nagarro (LHH-DL)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Importe adjudicado:&lt;/strong&gt; 1.342.850,00 €&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Objeto:&lt;/strong&gt; Alemania – Paquetes de software y sistemas de información – Nachbeauftragungen im Umstellungsprojekt S/4 HANA&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Número TED:&lt;/strong&gt; 697569-2026&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Organismo contratante:&lt;/strong&gt; Landeshauptstadt Hannover&lt;/p&gt;&lt;p&gt;&lt;strong&gt;País:&lt;/strong&gt; DEU&lt;/p&gt;&lt;p&gt;&lt;a href="https://ted.europa.eu/es/notice/-/detail/697569-2026"&gt;Abrir adjudicación oficial en TED&lt;/a&gt;&lt;/p&gt;</description>
       <category>ADJUDICADA UE</category>
       <category>Contratación pública</category>
       <category>Más de 500.000 euros</category>
