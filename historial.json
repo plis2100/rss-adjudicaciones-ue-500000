@@ -1,5 +1,29 @@
 [
   {
+    "id": "4072433f41a017e923980f2d731405f798b6dfbda73fb3b0b8357e6de0690b48",
+    "numero": "892497-2026",
+    "titulo": "ADJUDICADA UE | 18/12/2026 | Atlantic West Community Alliance CLG (IE4000068T) | 2.400.000,00 € | Irlanda – Protección del medio ambiente – Delivery of Conservation Measures using the Natura Communities approach in the Glenamoy Bog Complex SAC (Site code: 000500), Carrowmore Lake Complex SAC and the Owenduff/Nephin Complex",
+    "url": "https://ted.europa.eu/es/notice/-/detail/892497-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 18/12/2026</p><p><strong>Adjudicatario:</strong> Atlantic West Community Alliance CLG (IE4000068T)</p><p><strong>Importe adjudicado:</strong> 2.400.000,00 €</p><p><strong>Objeto:</strong> Irlanda – Protección del medio ambiente – Delivery of Conservation Measures using the Natura Communities approach in the Glenamoy Bog Complex SAC (Site code: 000500), Carrowmore Lake Complex SAC and the Owenduff/Nephin Complex</p><p><strong>Número TED:</strong> 892497-2026</p><p><strong>Organismo contratante:</strong> Department of Housing Local Government and Heritage</p><p><strong>País:</strong> IRL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/892497-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-12-18T01:00:00+01:00",
+    "fecha_publicacion": "2026-12-22T02:00:00+01:00",
+    "adjudicatario": "Atlantic West Community Alliance CLG (IE4000068T)",
+    "importe": 2400000.0,
+    "objeto": "Irlanda – Protección del medio ambiente – Delivery of Conservation Measures using the Natura Communities approach in the Glenamoy Bog Complex SAC (Site code: 000500), Carrowmore Lake Complex SAC and the Owenduff/Nephin Complex"
+  },
+  {
+    "id": "3485baa81f5343470e393ff83cb78f35126cc7ea5c73dae4b573c27d834a2420",
+    "numero": "876246-2026",
+    "titulo": "ADJUDICADA UE | 16/12/2026 | SoftwareOne Deutschland GmbH (DE 141626867) | 1.500.000,00 € | Alemania – Paquetes de software y sistemas de información – Rahmenvereinbarung Microsoft Lizenzen",
+    "url": "https://ted.europa.eu/es/notice/-/detail/876246-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 16/12/2026</p><p><strong>Adjudicatario:</strong> SoftwareOne Deutschland GmbH (DE 141626867)</p><p><strong>Importe adjudicado:</strong> 1.500.000,00 €</p><p><strong>Objeto:</strong> Alemania – Paquetes de software y sistemas de información – Rahmenvereinbarung Microsoft Lizenzen</p><p><strong>Número TED:</strong> 876246-2026</p><p><strong>Organismo contratante:</strong> Investitionsbank Sachsen-Anhalt</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/876246-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-12-16T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "SoftwareOne Deutschland GmbH (DE 141626867)",
+    "importe": 1500000.0,
+    "objeto": "Alemania – Paquetes de software y sistemas de información – Rahmenvereinbarung Microsoft Lizenzen"
+  },
+  {
     "id": "161aea4021e21317a0f85cd169aa2f56163fbcefc486551038964625cfc68d5f",
     "numero": "875378-2026",
     "titulo": "ADJUDICADA UE | 15/12/2026 | L & D Betriebsgastronomie GmbH (t: 026413080263) | 3.800.000,00 € | Alemania – Servicios de cantina y de suministros de comidas desde el exterior – Konferenz- und Veranstaltungsbewirtung sowie Bewirtschaftung der Gemeinschaftsgastronomie (Mitarbeiterverpflegung)",
@@ -72,6 +96,18 @@
     "objeto": "Países Bajos – Servicios de suministro de personal, incluido personal temporal – Senior Platform Engineer (Geo services) - cluster BCO"
   },
   {
+    "id": "36c7020720f699accc7570933ca4cd5714a541ef9f4058abe42f817c25941d84",
+    "numero": "887608-2026",
+    "titulo": "ADJUDICADA UE | 09/12/2026 | Kommunal- und Landmaschinen GmbH (DE812490721) | 511.949,90 € | Alemania – Vehículos de motor – Lieferung eines Mehrzweckgeräteträgers inklusive Mähgeräte",
+    "url": "https://ted.europa.eu/es/notice/-/detail/887608-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 09/12/2026</p><p><strong>Adjudicatario:</strong> Kommunal- und Landmaschinen GmbH (DE812490721)</p><p><strong>Importe adjudicado:</strong> 511.949,90 €</p><p><strong>Objeto:</strong> Alemania – Vehículos de motor – Lieferung eines Mehrzweckgeräteträgers inklusive Mähgeräte</p><p><strong>Número TED:</strong> 887608-2026</p><p><strong>Organismo contratante:</strong> Landkreis Zwickau - Landratsamt</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/887608-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-12-09T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-21T02:00:00+01:00",
+    "adjudicatario": "Kommunal- und Landmaschinen GmbH (DE812490721)",
+    "importe": 511949.9,
+    "objeto": "Alemania – Vehículos de motor – Lieferung eines Mehrzweckgeräteträgers inklusive Mähgeräte"
+  },
+  {
     "id": "6c05eed7123ab6e67096912dbd15fe025b647e4848fe36041fd9100ac60a2de0",
     "numero": "871435-2026",
     "titulo": "ADJUDICADA UE | 08/12/2026 | Flicorp Kersekedelmi és Szolgáltató Kft. (12602733219) | 9.823.252,00 € | Hungría – Grifos, llaves, válvulas y aparatos similares – VALSERVE gy.VEL-PAK és RAMA típ.armatúrák és alk.",
@@ -130,6 +166,18 @@
     "adjudicatario": "Unidata SpA (06187081002)",
     "importe": 2711280.0,
     "objeto": "Italia – Servicios relacionados con datos – Procedura aperta, ex art. 71 del D.lgs. n. 36/2023, per l’affidamento del Servizio di Telelettura a rete fissa LoRaWANTM degli smart meter nella provincia di Bari. CIG: BBD813A332"
+  },
+  {
+    "id": "6c34f303400ecedb66d58ea0b2e8144b80745391a92ca7c1c12cff459b02e319",
+    "numero": "893533-2026",
+    "titulo": "ADJUDICADA UE | 04/12/2026 | Diringer & Scheidel GmbH & Co. KG - BAUUNTERNEHMUNG (275ca445-ce09-457f-a98c-ec4c01fd0d69) | 2.166.524,80 € | Alemania – Trabajos subterráneos distintos de los túneles, pozos y pasos subterráneos – Betriebshof Käfertal - VE3 Vorabmaßnahmen",
+    "url": "https://ted.europa.eu/es/notice/-/detail/893533-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 04/12/2026</p><p><strong>Adjudicatario:</strong> Diringer &amp; Scheidel GmbH &amp; Co. KG - BAUUNTERNEHMUNG (275ca445-ce09-457f-a98c-ec4c01fd0d69)</p><p><strong>Importe adjudicado:</strong> 2.166.524,80 €</p><p><strong>Objeto:</strong> Alemania – Trabajos subterráneos distintos de los túneles, pozos y pasos subterráneos – Betriebshof Käfertal - VE3 Vorabmaßnahmen</p><p><strong>Número TED:</strong> 893533-2026</p><p><strong>Organismo contratante:</strong> MV Mannheimer Verkehr GmbH</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/893533-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-12-04T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-22T02:00:00+01:00",
+    "adjudicatario": "Diringer & Scheidel GmbH & Co. KG - BAUUNTERNEHMUNG (275ca445-ce09-457f-a98c-ec4c01fd0d69)",
+    "importe": 2166524.8,
+    "objeto": "Alemania – Trabajos subterráneos distintos de los túneles, pozos y pasos subterráneos – Betriebshof Käfertal - VE3 Vorabmaßnahmen"
   },
   {
     "id": "0eebdf04557a0df8ddd2e961f06c5dc9e59cb1ff3857430bfa8005ab86305cac",
@@ -384,6 +432,18 @@
     "objeto": "Chequia – Paquetes de software y sistemas informáticos diversos – Dodávka licencí Microsoft"
   },
   {
+    "id": "67021ad3779c4b520a1c36b15fb8d49faa8a633bdaffdb862c2f62cf07e33e12",
+    "numero": "887438-2026",
+    "titulo": "ADJUDICADA UE | 27/11/2026 | FDC (FR01950572222) / EVENFLOW (BE0568875009) / OHB DS (DE114422489) / STP (BE0835142383) / LUXSPACE SARL (LU20546250) | 16.500.000,00 € | Chequia – Otros servicios – EUSPA-OP-07-25 - Make it with Space",
+    "url": "https://ted.europa.eu/es/notice/-/detail/887438-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 27/11/2026</p><p><strong>Adjudicatario:</strong> FDC (FR01950572222) / EVENFLOW (BE0568875009) / OHB DS (DE114422489) / STP (BE0835142383) / LUXSPACE SARL (LU20546250)</p><p><strong>Importe adjudicado:</strong> 16.500.000,00 €</p><p><strong>Objeto:</strong> Chequia – Otros servicios – EUSPA-OP-07-25 - Make it with Space</p><p><strong>Número TED:</strong> 887438-2026</p><p><strong>Organismo contratante:</strong> European Union Agency for the Space Programme</p><p><strong>País:</strong> CZE</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/887438-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-27T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-21T02:00:00+01:00",
+    "adjudicatario": "FDC (FR01950572222) / EVENFLOW (BE0568875009) / OHB DS (DE114422489) / STP (BE0835142383) / LUXSPACE SARL (LU20546250)",
+    "importe": 16500000.0,
+    "objeto": "Chequia – Otros servicios – EUSPA-OP-07-25 - Make it with Space"
+  },
+  {
     "id": "91e4c092b88dd924a0ca8d37fe7d5eb5d0a31895875e3fc75f410ced85a7df61",
     "numero": "832398-2026",
     "titulo": "ADJUDICADA UE | 26/11/2026 | Etna Trasporti S.p.A. (00121700876) | 10.115.018,12 € | Italia – Servicios de transporte por carretera – Concessione del servizio di trasporto pubblico locale passeggeri su gomma a carattere urbano nel comune di Ragusa",
@@ -442,6 +502,18 @@
     "adjudicatario": "Erste & Steiermärkische S-Leasing d.o.o. (46550671661)",
     "importe": 3765994.0,
     "objeto": "Croacia – Vehículos de motor – Nabava termičkih vozila putem financijskog leasinga - Grupa 2. Poluteretno vozilo malo i poluteretno vozilo srednje"
+  },
+  {
+    "id": "d546f15595e9001072a4ce3b77752d60321a52e16621d0b07c7641f2b38752c0",
+    "numero": "883356-2026",
+    "titulo": "ADJUDICADA UE | 26/11/2026 | Vitamine & Zo B.V. (08063183) | 688.000,00 € | Países Bajos – Frutas y frutos de cáscara – Fruit op de Werkplek",
+    "url": "https://ted.europa.eu/es/notice/-/detail/883356-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 26/11/2026</p><p><strong>Adjudicatario:</strong> Vitamine &amp; Zo B.V. (08063183)</p><p><strong>Importe adjudicado:</strong> 688.000,00 €</p><p><strong>Objeto:</strong> Países Bajos – Frutas y frutos de cáscara – Fruit op de Werkplek</p><p><strong>Número TED:</strong> 883356-2026</p><p><strong>Organismo contratante:</strong> Rijn IJssel</p><p><strong>País:</strong> NLD</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/883356-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-26T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
+    "adjudicatario": "Vitamine & Zo B.V. (08063183)",
+    "importe": 688000.0,
+    "objeto": "Países Bajos – Frutas y frutos de cáscara – Fruit op de Werkplek"
   },
   {
     "id": "46539099bf94974aac22cf8f8a1e139bf1688c440328c9fedd1dc88ab1ebe140",
@@ -516,6 +588,18 @@
     "objeto": "Finlandia – Servicios de mantenimiento y reparación de software – IT-järjestelmän ylläpitopalvelut"
   },
   {
+    "id": "7c4e21c09b916b8813a4177743693e2132ada3d3f7843b426a329285eb7e135f",
+    "numero": "892068-2026",
+    "titulo": "ADJUDICADA UE | 24/11/2026 | SIA MBD Latvia (40003901010) | 2.385.000,00 € | Letonia – Servicios de publicidad – Mediju plānošanas un reklāmu izvietošanas masu medijos pakalpojumu iegāde",
+    "url": "https://ted.europa.eu/es/notice/-/detail/892068-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/11/2026</p><p><strong>Adjudicatario:</strong> SIA MBD Latvia (40003901010)</p><p><strong>Importe adjudicado:</strong> 2.385.000,00 €</p><p><strong>Objeto:</strong> Letonia – Servicios de publicidad – Mediju plānošanas un reklāmu izvietošanas masu medijos pakalpojumu iegāde</p><p><strong>Número TED:</strong> 892068-2026</p><p><strong>Organismo contratante:</strong> Akciju sabiedrība “Latvenergo”</p><p><strong>País:</strong> LVA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/892068-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-24T03:00:00+01:00",
+    "fecha_publicacion": "2026-12-22T02:00:00+01:00",
+    "adjudicatario": "SIA MBD Latvia (40003901010)",
+    "importe": 2385000.0,
+    "objeto": "Letonia – Servicios de publicidad – Mediju plānošanas un reklāmu izvietošanas masu medijos pakalpojumu iegāde"
+  },
+  {
     "id": "339210977534d965507f2fbc97cad4cd2c4c924d08c3979c0466da2e9f71f724",
     "numero": "839317-2026",
     "titulo": "ADJUDICADA UE | 24/11/2026 | VITACOR MEDICAL, S.L. (B15945819) | 644.000,00 € | España – Implantes quirúrgicos – Suministro Sucesivo de dispositivos de asistencia ventricular izquierda implantable de larga duración, para los servicios de cardiología y cirugía cardíaca del Área Sanitaria da Coruña e Cee.",
@@ -586,6 +670,18 @@
     "adjudicatario": "VODOPRIVREDA SISAK d.d. (74693095742)",
     "importe": 18050000.0,
     "objeto": "Croacia – Servicios de protección contra los riesgos o peligros naturales – Usluga preventivne, redovne i izvanredne obrane od poplava i leda na branjenom području br. 10: područje maloga sliva Banovina"
+  },
+  {
+    "id": "d988a2dd71252b1b16e659885cec76b3d86eb8060d121e85db52588882ba3b5e",
+    "numero": "883086-2026",
+    "titulo": "ADJUDICADA UE | 23/11/2026 | ITG Ingenieur-, Tief-, und Gleisbau (dfb67d84-db2f-40b2-a9b4-3e1a99d563d1) | 1.696.357,15 € | Alemania – Trabajos de construcción – Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121",
+    "url": "https://ted.europa.eu/es/notice/-/detail/883086-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 23/11/2026</p><p><strong>Adjudicatario:</strong> ITG Ingenieur-, Tief-, und Gleisbau (dfb67d84-db2f-40b2-a9b4-3e1a99d563d1)</p><p><strong>Importe adjudicado:</strong> 1.696.357,15 €</p><p><strong>Objeto:</strong> Alemania – Trabajos de construcción – Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121</p><p><strong>Número TED:</strong> 883086-2026</p><p><strong>Organismo contratante:</strong> DB Station&amp;Service AG (Bukr 11)</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/883086-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-23T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
+    "adjudicatario": "ITG Ingenieur-, Tief-, und Gleisbau (dfb67d84-db2f-40b2-a9b4-3e1a99d563d1)",
+    "importe": 1696357.15,
+    "objeto": "Alemania – Trabajos de construcción – Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121"
   },
   {
     "id": "fba251d316dc9aa442ccd90bb101baaf8f53895cf6e957cddecefcddfced8e0a",
@@ -732,6 +828,18 @@
     "objeto": "Alemania – Servicios de sanidad de las empresas – Ex-Post: arbeitsmedizinische Betreuung für die Kreisverwaltung Coesfeld"
   },
   {
+    "id": "823103c9d33961173795f683260db8fe6522e080babda076ee1ab50ca3693ae5",
+    "numero": "892071-2026",
+    "titulo": "ADJUDICADA UE | 19/11/2026 | GEOLITHE (38780859500038) | 750.000,00 € | Francia – Estudios de ingeniería – Ouvrages de protection contre les chutes de blocs – Études géotechniques, suivi de travaux, inspections des ouvrages et astreintes d’intervention",
+    "url": "https://ted.europa.eu/es/notice/-/detail/892071-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 19/11/2026</p><p><strong>Adjudicatario:</strong> GEOLITHE (38780859500038)</p><p><strong>Importe adjudicado:</strong> 750.000,00 €</p><p><strong>Objeto:</strong> Francia – Estudios de ingeniería – Ouvrages de protection contre les chutes de blocs – Études géotechniques, suivi de travaux, inspections des ouvrages et astreintes d’intervention</p><p><strong>Número TED:</strong> 892071-2026</p><p><strong>Organismo contratante:</strong> DIR MED</p><p><strong>País:</strong> FRA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/892071-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-19T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-22T02:00:00+01:00",
+    "adjudicatario": "GEOLITHE (38780859500038)",
+    "importe": 750000.0,
+    "objeto": "Francia – Estudios de ingeniería – Ouvrages de protection contre les chutes de blocs – Études géotechniques, suivi de travaux, inspections des ouvrages et astreintes d’intervention"
+  },
+  {
     "id": "265af77cef2430e20c65aaad1f45637a7d7bbc8522f3ff5ef78d68aab513526d",
     "numero": "808410-2026",
     "titulo": "ADJUDICADA UE | 18/11/2026 | Pon's Automobielhandel BV (31038797) | 7.784.500,00 € | Países Bajos – Vehículos de emergencia – Landelijk - Ombouw hulpverlenende voertuigen Incidentenbestrijding",
@@ -814,6 +922,30 @@
     "adjudicatario": "UTE Alcudia Servicios y Obras, S.L. - Ocide Construcción, S.A. (B03217353 - A96853577)",
     "importe": 10198568.32,
     "objeto": "España – Trabajos de construcción de inmuebles de viviendas colectivas – Obras de Ejecución de edificio de 57 viviendas de Protección Pública, y 57 plazas de aparcamiento en sótano, en la calle Artesans, 15 del Sector Benisaet de Torrent (Valencia)."
+  },
+  {
+    "id": "5d6215358badc8e27c3d3a472898d5e4e9c5468aa864b2deeb41a90ef9c9eb37",
+    "numero": "886084-2026",
+    "titulo": "ADJUDICADA UE | 17/11/2026 | XELIANS ARCHIVAGE (324 847 094 00277) | 607.491,00 € | Francia – Mantenimiento de software de tecnología de la información – Tierce Maintenance Applicative de la gestion de contenus Alfresco et prestations associées",
+    "url": "https://ted.europa.eu/es/notice/-/detail/886084-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 17/11/2026</p><p><strong>Adjudicatario:</strong> XELIANS ARCHIVAGE (324 847 094 00277)</p><p><strong>Importe adjudicado:</strong> 607.491,00 €</p><p><strong>Objeto:</strong> Francia – Mantenimiento de software de tecnología de la información – Tierce Maintenance Applicative de la gestion de contenus Alfresco et prestations associées</p><p><strong>Número TED:</strong> 886084-2026</p><p><strong>Organismo contratante:</strong> Ville de Marseille</p><p><strong>País:</strong> FRA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/886084-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-17T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-21T02:00:00+01:00",
+    "adjudicatario": "XELIANS ARCHIVAGE (324 847 094 00277)",
+    "importe": 607491.0,
+    "objeto": "Francia – Mantenimiento de software de tecnología de la información – Tierce Maintenance Applicative de la gestion de contenus Alfresco et prestations associées"
+  },
+  {
+    "id": "6aa65f9dcaed3ee3f21cf0c434a622a7dcfd91985396e74b22bbd4699b16ab28",
+    "numero": "882781-2026",
+    "titulo": "ADJUDICADA UE | 17/11/2026 | The Boston Consulting Group BV/SR (449557287) | 1.000.000,00 € | Luxemburgo – Servicios de asistencia técnica – Critical Raw Materials heatmap",
+    "url": "https://ted.europa.eu/es/notice/-/detail/882781-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 17/11/2026</p><p><strong>Adjudicatario:</strong> The Boston Consulting Group BV/SR (449557287)</p><p><strong>Importe adjudicado:</strong> 1.000.000,00 €</p><p><strong>Objeto:</strong> Luxemburgo – Servicios de asistencia técnica – Critical Raw Materials heatmap</p><p><strong>Número TED:</strong> 882781-2026</p><p><strong>Organismo contratante:</strong> EUROPEAN INVESTMENT BANK</p><p><strong>País:</strong> LUX</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/882781-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-17T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
+    "adjudicatario": "The Boston Consulting Group BV/SR (449557287)",
+    "importe": 1000000.0,
+    "objeto": "Luxemburgo – Servicios de asistencia técnica – Critical Raw Materials heatmap"
   },
   {
     "id": "2aa8a7a42bc5a9ab05a0f4f4c9bca43f9ab09bc6c8b252ad95d7d850ded721df",
@@ -1164,6 +1296,18 @@
     "objeto": "Croacia – Servicios de protección contra los riesgos o peligros naturales – Usluga preventivne, redovne i izvanredne obrane od poplava i leda na branjenom području br. 17: područje maloga sliva Karašica-Vučica, osim međudržavne rijeke Drave"
   },
   {
+    "id": "73081d5fae9e1362bba5e27bfd56751becbf4e89a141f29ebb9159b7db7764b1",
+    "numero": "885605-2026",
+    "titulo": "ADJUDICADA UE | 11/11/2026 | VODOPRIVREDA SPLIT, d.d. (91694259484) | 13.093.000,00 € | Croacia – Servicios de protección contra los riesgos o peligros naturales – Usluga preventivne, redovne i izvanredne obrana od poplava i leda na branjenom području br. 29: područje maloga sliva Srednjodalmatinsko primorje i otoci",
+    "url": "https://ted.europa.eu/es/notice/-/detail/885605-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 11/11/2026</p><p><strong>Adjudicatario:</strong> VODOPRIVREDA SPLIT, d.d. (91694259484)</p><p><strong>Importe adjudicado:</strong> 13.093.000,00 €</p><p><strong>Objeto:</strong> Croacia – Servicios de protección contra los riesgos o peligros naturales – Usluga preventivne, redovne i izvanredne obrana od poplava i leda na branjenom području br. 29: područje maloga sliva Srednjodalmatinsko primorje i otoci</p><p><strong>Número TED:</strong> 885605-2026</p><p><strong>Organismo contratante:</strong> Hrvatske vode, pravna osoba za upravljanje vodama</p><p><strong>País:</strong> HRV</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/885605-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-11T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-21T02:00:00+01:00",
+    "adjudicatario": "VODOPRIVREDA SPLIT, d.d. (91694259484)",
+    "importe": 13093000.0,
+    "objeto": "Croacia – Servicios de protección contra los riesgos o peligros naturales – Usluga preventivne, redovne i izvanredne obrana od poplava i leda na branjenom području br. 29: područje maloga sliva Srednjodalmatinsko primorje i otoci"
+  },
+  {
     "id": "e23c9d42ad11247dc57756dfd0f187ca19ee6166933553edb5217a952f49d1dd",
     "numero": "866373-2026",
     "titulo": "ADJUDICADA UE | 11/11/2026 | Excelência Robótica Unipessoal, Lda. (514423846) | 2.529.500,00 € | Portugal – Técnicas operatorias – Concurso Público para aquisição de equipamento de Cirurgia Robótica e de Mesa Operatória emparelhável para o bloco operatório do Hospital do Santo Espírito da Ilha Terceira, E.P.E.R.",
@@ -1174,6 +1318,18 @@
     "adjudicatario": "Excelência Robótica Unipessoal, Lda. (514423846)",
     "importe": 2529500.0,
     "objeto": "Portugal – Técnicas operatorias – Concurso Público para aquisição de equipamento de Cirurgia Robótica e de Mesa Operatória emparelhável para o bloco operatório do Hospital do Santo Espírito da Ilha Terceira, E.P.E.R."
+  },
+  {
+    "id": "db120ff8d10940ca67de09cb4fd7911694246fb82e8508170be304e0a1d82c55",
+    "numero": "883035-2026",
+    "titulo": "ADJUDICADA UE | 11/11/2026 | Yuno Limited (467144) | 138.199.732,00 € | Irlanda – Electricidad – UEL005F-35_Provision of Unmetered Electricity to the Public Sector",
+    "url": "https://ted.europa.eu/es/notice/-/detail/883035-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 11/11/2026</p><p><strong>Adjudicatario:</strong> Yuno Limited (467144)</p><p><strong>Importe adjudicado:</strong> 138.199.732,00 €</p><p><strong>Objeto:</strong> Irlanda – Electricidad – UEL005F-35_Provision of Unmetered Electricity to the Public Sector</p><p><strong>Número TED:</strong> 883035-2026</p><p><strong>Organismo contratante:</strong> The Office of Government Procurement</p><p><strong>País:</strong> IRL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/883035-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-11T01:00:00+01:00",
+    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
+    "adjudicatario": "Yuno Limited (467144)",
+    "importe": 138199732.0,
+    "objeto": "Irlanda – Electricidad – UEL005F-35_Provision of Unmetered Electricity to the Public Sector"
   },
   {
     "id": "71537c7932c1ae8c776e32cf8c6a86abd3223abb0c9f9976d2238f65f7abf477",
@@ -2460,6 +2616,18 @@
     "objeto": "España – Servicios de arquitectura, construcción, ingeniería e inspección – Asistencia técnica, control y vigilancia de las obras Ampliación de la red de saneamiento en El Paso. Colectores de El Barrial"
   },
   {
+    "id": "c259c8f85a3fd348ab126f0888f4c75d5865acd48c4fec4aadeb3c61b1bce730",
+    "numero": "893340-2026",
+    "titulo": "ADJUDICADA UE | 27/10/2026 | Ferro e Gambardella srl (05427060826) | 720.012,00 € | Italia – Servicios de seguros de automóviles – SERVIZIO DI COPERTURA ASSICURATIVA TRIENNALE R.C.A E A.R.D. PER GLI AUTOMEZZI DI PROPRIETA DEL COMUNE DI PALERMOIN FORZA ALLAUTOPARCO COMUNALE E ALLAUTOPARCO DEL CORPO DI POLIZIA MUNICIPALE",
+    "url": "https://ted.europa.eu/es/notice/-/detail/893340-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 27/10/2026</p><p><strong>Adjudicatario:</strong> Ferro e Gambardella srl (05427060826)</p><p><strong>Importe adjudicado:</strong> 720.012,00 €</p><p><strong>Objeto:</strong> Italia – Servicios de seguros de automóviles – SERVIZIO DI COPERTURA ASSICURATIVA TRIENNALE R.C.A E A.R.D. PER GLI AUTOMEZZI DI PROPRIETA DEL COMUNE DI PALERMOIN FORZA ALLAUTOPARCO COMUNALE E ALLAUTOPARCO DEL CORPO DI POLIZIA MUNICIPALE</p><p><strong>Número TED:</strong> 893340-2026</p><p><strong>Organismo contratante:</strong> Comune di Palermo</p><p><strong>País:</strong> ITA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/893340-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-27T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-22T02:00:00+01:00",
+    "adjudicatario": "Ferro e Gambardella srl (05427060826)",
+    "importe": 720012.0,
+    "objeto": "Italia – Servicios de seguros de automóviles – SERVIZIO DI COPERTURA ASSICURATIVA TRIENNALE R.C.A E A.R.D. PER GLI AUTOMEZZI DI PROPRIETA DEL COMUNE DI PALERMOIN FORZA ALLAUTOPARCO COMUNALE E ALLAUTOPARCO DEL CORPO DI POLIZIA MUNICIPALE"
+  },
+  {
     "id": "6c7534a00f825ca6cc84e81c6d38ffe519b72e84d5dc0b1dd6f4efa7fd94807c",
     "numero": "749227-2026",
     "titulo": "ADJUDICADA UE | 26/10/2026 | IBH-Ingenieurgesellschaft (HRB15399) | 2.155.927,66 € | Alemania – Servicios de arquitectura, construcción, ingeniería e inspección – Gesamtsanierung BG Klinikum Duisburg - Fachplanung Technische Ausstattung HLSK",
@@ -2662,6 +2830,18 @@
     "adjudicatario": "ES ENERGIES (FR82501193171)",
     "importe": 20000000.0,
     "objeto": "Francia – Electricidad – Supply of electricity for Euro metropole of Strasbourg"
+  },
+  {
+    "id": "4b728f5394f212608bf98874ef51e6b14e0bbfd4d9d186812ca3a243e3cad8fa",
+    "numero": "882691-2026",
+    "titulo": "ADJUDICADA UE | 23/10/2026 | GLOBAL Bau (DE298344973) | 7.507.629,23 € | Alemania – Trabajos de construcción de clínicas – Rohbauarbeiten",
+    "url": "https://ted.europa.eu/es/notice/-/detail/882691-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 23/10/2026</p><p><strong>Adjudicatario:</strong> GLOBAL Bau (DE298344973)</p><p><strong>Importe adjudicado:</strong> 7.507.629,23 €</p><p><strong>Objeto:</strong> Alemania – Trabajos de construcción de clínicas – Rohbauarbeiten</p><p><strong>Número TED:</strong> 882691-2026</p><p><strong>Organismo contratante:</strong> Katholische Kliniken im Märkischen Kreis gem. GmbH</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/882691-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-23T04:00:00+02:00",
+    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
+    "adjudicatario": "GLOBAL Bau (DE298344973)",
+    "importe": 7507629.23,
+    "objeto": "Alemania – Trabajos de construcción de clínicas – Rohbauarbeiten"
   },
   {
     "id": "fc49f9115fe53ab2971257d4fa6246a7913eafacd447b295ce416c8d191f320f",
@@ -3274,6 +3454,18 @@
     "adjudicatario": "Stiemo UAB (303477554)",
     "importe": 4178309.08,
     "objeto": "Lituania – Trabajos de construcción de tuberías, líneas de comunicación y líneas de conducción eléctrica – 110 kV OL Kelmė-Kražiai projektavimas ir rangos darbai"
+  },
+  {
+    "id": "edfef8cb285d7f2ca2308a687381464735b6aa49da5f41c2d07242d2d4e0edd8",
+    "numero": "875829-2026",
+    "titulo": "ADJUDICADA UE | 16/10/2026 | SOCOCTEC CONSTRUCTION (834 157 513 00922) / BATIPLUS (392 554 200 00098) / QUALICONSULT (401 449 855 00535) / QUALICONSULT EXPLOITATION (442 848 925 00404) | 24.000.000,00 € | Francia – Servicios de control técnico – Accord-cadre à bons de commandes pour réalisation de missions de contrôle technique dans le cadre des opérations immobilières confiées par contrat de mandat à ILE-DE-FRANCE CONSTRUCTION DURABLE",
+    "url": "https://ted.europa.eu/es/notice/-/detail/875829-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 16/10/2026</p><p><strong>Adjudicatario:</strong> SOCOCTEC CONSTRUCTION (834 157 513 00922) / BATIPLUS (392 554 200 00098) / QUALICONSULT (401 449 855 00535) / QUALICONSULT EXPLOITATION (442 848 925 00404)</p><p><strong>Importe adjudicado:</strong> 24.000.000,00 €</p><p><strong>Objeto:</strong> Francia – Servicios de control técnico – Accord-cadre à bons de commandes pour réalisation de missions de contrôle technique dans le cadre des opérations immobilières confiées par contrat de mandat à ILE-DE-FRANCE CONSTRUCTION DURABLE</p><p><strong>Número TED:</strong> 875829-2026</p><p><strong>Organismo contratante:</strong> Région Ile de France</p><p><strong>País:</strong> FRA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/875829-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-16T04:00:00+02:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "SOCOCTEC CONSTRUCTION (834 157 513 00922) / BATIPLUS (392 554 200 00098) / QUALICONSULT (401 449 855 00535) / QUALICONSULT EXPLOITATION (442 848 925 00404)",
+    "importe": 24000000.0,
+    "objeto": "Francia – Servicios de control técnico – Accord-cadre à bons de commandes pour réalisation de missions de contrôle technique dans le cadre des opérations immobilières confiées par contrat de mandat à ILE-DE-FRANCE CONSTRUCTION DURABLE"
   },
   {
     "id": "a3851fa198d05bbdc2231d04d51b41dd66510879c47bff30497a547c2063f526",
@@ -4308,6 +4500,18 @@
     "objeto": "Letonia – Trabajos de construcción – Operatīvie vispārceltnieciskie darbi"
   },
   {
+    "id": "e5f4cecb9a043d13549ef23200d9bb175bf3b858773eba93fcc81060a92aedb6",
+    "numero": "876463-2026",
+    "titulo": "ADJUDICADA UE | 08/10/2026 | PLEIADES SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. (00978310522) | 1.477.545,00 € | Italia – Servicios de bibliotecas, archivos, museos y otros servicios culturales – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEI SERVIZI DELLA BIBLIOTECA CIVICA FALESIANA, DELLA BIDIBIBOOK DI RIOTORTO E DELL’ARCHIVIO STORICO DELLA CITTÀ DI PIOMBINO",
+    "url": "https://ted.europa.eu/es/notice/-/detail/876463-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 08/10/2026</p><p><strong>Adjudicatario:</strong> PLEIADES SOCIETA&#x27; COOPERATIVA SOCIALE O.N.L.U.S. (00978310522)</p><p><strong>Importe adjudicado:</strong> 1.477.545,00 €</p><p><strong>Objeto:</strong> Italia – Servicios de bibliotecas, archivos, museos y otros servicios culturales – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEI SERVIZI DELLA BIBLIOTECA CIVICA FALESIANA, DELLA BIDIBIBOOK DI RIOTORTO E DELL’ARCHIVIO STORICO DELLA CITTÀ DI PIOMBINO</p><p><strong>Número TED:</strong> 876463-2026</p><p><strong>Organismo contratante:</strong> SOCIETA&#x27; CONSORTILE ENERGIA TOSCANA S.C.R.L. - CONSORZIO ENERGIA TOSCANA</p><p><strong>País:</strong> ITA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/876463-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-08T04:00:00+02:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "PLEIADES SOCIETA' COOPERATIVA SOCIALE O.N.L.U.S. (00978310522)",
+    "importe": 1477545.0,
+    "objeto": "Italia – Servicios de bibliotecas, archivos, museos y otros servicios culturales – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEI SERVIZI DELLA BIBLIOTECA CIVICA FALESIANA, DELLA BIDIBIBOOK DI RIOTORTO E DELL’ARCHIVIO STORICO DELLA CITTÀ DI PIOMBINO"
+  },
+  {
     "id": "58458cc75a944ee404f4a08555e32259dc2aa8132215e40a83215cb3e43751c6",
     "numero": "712847-2026",
     "titulo": "ADJUDICADA UE | 08/10/2026 | DALKIA (45650053706585) / ENGIE ENERGIE SERVICES - ENGIE (55204695503377) | 960.000,00 € | Francia – Servicios de reparación y mantenimiento de calefacción central – AOO MARCHE D’EXPLOITATION DES INSTALLATIONS DE CHAUFFAGE, DE VENTILATION, DE CLIMATISATION, DE PRODUCTION D’EAU CHAUDE SANITAIRE ET DE TRAITEMENT D’EAU DU CH LIESSIES / CH JEUMONT",
@@ -5148,6 +5352,18 @@
     "objeto": "España – Productos de caucho – Suministro de silemblocks, muelles batra estrella, piezas caucho con requerimiento de calidad \"c\" 04.26"
   },
   {
+    "id": "b23fabda2dfab4ce87240a677c6e820461ef013d76402a202e6f14e648efddb5",
+    "numero": "883770-2026",
+    "titulo": "ADJUDICADA UE | 01/10/2026 | Brobeil Aufzüge GmbH & Co. KG (DE 146 544 011) | 658.601,00 € | Alemania – Trabajos de construcción – Förderanlagen 2 nach Maschinenrichtlinie",
+    "url": "https://ted.europa.eu/es/notice/-/detail/883770-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> Brobeil Aufzüge GmbH &amp; Co. KG (DE 146 544 011)</p><p><strong>Importe adjudicado:</strong> 658.601,00 €</p><p><strong>Objeto:</strong> Alemania – Trabajos de construcción – Förderanlagen 2 nach Maschinenrichtlinie</p><p><strong>Número TED:</strong> 883770-2026</p><p><strong>Organismo contratante:</strong> Stadt Augsburg</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/883770-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
+    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
+    "adjudicatario": "Brobeil Aufzüge GmbH & Co. KG (DE 146 544 011)",
+    "importe": 658601.0,
+    "objeto": "Alemania – Trabajos de construcción – Förderanlagen 2 nach Maschinenrichtlinie"
+  },
+  {
     "id": "b0e2d395a53085f9cbf7cd47d493ff3514230ec60a275838a6527ebc073e6cd6",
     "numero": "716733-2026",
     "titulo": "ADJUDICADA UE | 01/10/2026 | PS Carmody Contractors Ltd (503735) | 2.280.462,33 € | Irlanda – Trabajos de construcción – UL1013 Proposed Fire Defect Remediation Works at Cappavilla Student Accomodation, University of Limerick",
@@ -5782,221 +5998,5 @@
     "adjudicatario": "NARODNE NOVINE d.d. (64546066176) / PRINT CENTAR KRAPINA d.o.o. (28351505333)",
     "importe": 631493.98,
     "objeto": "Croacia – Servicios de impresión – Usluge tiskanja tiskanica"
-  },
-  {
-    "id": "3d2b57e2f1bf3d3f42a452f291d3794ef5bd3cdcf55b50362098b212beddc588",
-    "numero": "734854-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | UTE OBRASCON HUARTE LAIN, S.A. (40%) - CONSTRUCCIONES SANCHEZ DOMINGUEZ-SANDO, S.A.U. (26%) - ALTUNA Y URIA, S.A. (17%) - CHM OBRAS E INFRAESTRUCTURAS, S.A. (17%) (U88966312) | 199.734.168,00 € | España – Trabajos de demolición, explanación y limpieza del terreno – Obras de ejecución del proyecto de construcción de plataforma de la línea de alta velocidad de la conexión Madrid - País Vasco - frontera francesa. Tramo: Burgos-Vitoria. Subtramo: Manzanos - La Puebla de Arganzón",
-    "url": "https://ted.europa.eu/es/notice/-/detail/734854-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> UTE OBRASCON HUARTE LAIN, S.A. (40%) - CONSTRUCCIONES SANCHEZ DOMINGUEZ-SANDO, S.A.U. (26%) - ALTUNA Y URIA, S.A. (17%) - CHM OBRAS E INFRAESTRUCTURAS, S.A. (17%) (U88966312)</p><p><strong>Importe adjudicado:</strong> 199.734.168,00 €</p><p><strong>Objeto:</strong> España – Trabajos de demolición, explanación y limpieza del terreno – Obras de ejecución del proyecto de construcción de plataforma de la línea de alta velocidad de la conexión Madrid - País Vasco - frontera francesa. Tramo: Burgos-Vitoria. Subtramo: Manzanos - La Puebla de Arganzón</p><p><strong>Número TED:</strong> 734854-2026</p><p><strong>Organismo contratante:</strong> ADIF-AltaVelocidad</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/734854-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-10-23T04:00:00+02:00",
-    "adjudicatario": "UTE OBRASCON HUARTE LAIN, S.A. (40%) - CONSTRUCCIONES SANCHEZ DOMINGUEZ-SANDO, S.A.U. (26%) - ALTUNA Y URIA, S.A. (17%) - CHM OBRAS E INFRAESTRUCTURAS, S.A. (17%) (U88966312)",
-    "importe": 199734168.0,
-    "objeto": "España – Trabajos de demolición, explanación y limpieza del terreno – Obras de ejecución del proyecto de construcción de plataforma de la línea de alta velocidad de la conexión Madrid - País Vasco - frontera francesa. Tramo: Burgos-Vitoria. Subtramo: Manzanos - La Puebla de Arganzón"
-  },
-  {
-    "id": "d541f36964efc02d67209ab46d045e9f37d4273d317b90783b014260fd3ee271",
-    "numero": "734556-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | HEP-Opskrba d.o.o. (63073332379) | 1.947.852,47 € | Croacia – Electricidad – Nabava električne energija po mjernim mjestima 2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/734556-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> HEP-Opskrba d.o.o. (63073332379)</p><p><strong>Importe adjudicado:</strong> 1.947.852,47 €</p><p><strong>Objeto:</strong> Croacia – Electricidad – Nabava električne energija po mjernim mjestima 2026</p><p><strong>Número TED:</strong> 734556-2026</p><p><strong>Organismo contratante:</strong> VODOVOD d.o.o. Makarska</p><p><strong>País:</strong> HRV</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/734556-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-10-23T04:00:00+02:00",
-    "adjudicatario": "HEP-Opskrba d.o.o. (63073332379)",
-    "importe": 1947852.47,
-    "objeto": "Croacia – Electricidad – Nabava električne energija po mjernim mjestima 2026"
-  },
-  {
-    "id": "19601b7ced0c45441c939c8fc4cb9243e9ed698c557225a9fe0945a67b99151c",
-    "numero": "736408-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | Gestión de Proyectos de Informática y Comunicaciones, S.L. (B91798256) | 596.849,00 € | España – Servicios de mantenimiento de sistemas – Servicio de Mantenimiento de la Infraestructura de Almacenamiento en Disco Open 11 y 12 de la plataforma de Sistemas Abiertos con destino a la AEAT",
-    "url": "https://ted.europa.eu/es/notice/-/detail/736408-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> Gestión de Proyectos de Informática y Comunicaciones, S.L. (B91798256)</p><p><strong>Importe adjudicado:</strong> 596.849,00 €</p><p><strong>Objeto:</strong> España – Servicios de mantenimiento de sistemas – Servicio de Mantenimiento de la Infraestructura de Almacenamiento en Disco Open 11 y 12 de la plataforma de Sistemas Abiertos con destino a la AEAT</p><p><strong>Número TED:</strong> 736408-2026</p><p><strong>Organismo contratante:</strong> Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/736408-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-10-23T04:00:00+02:00",
-    "adjudicatario": "Gestión de Proyectos de Informática y Comunicaciones, S.L. (B91798256)",
-    "importe": 596849.0,
-    "objeto": "España – Servicios de mantenimiento de sistemas – Servicio de Mantenimiento de la Infraestructura de Almacenamiento en Disco Open 11 y 12 de la plataforma de Sistemas Abiertos con destino a la AEAT"
-  },
-  {
-    "id": "d3fa64ecd4a5d6481dcfa5243aa4c8d87a0dc4b97eac2a92a777837f1dd8eb67",
-    "numero": "748038-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | Sol de Valdivia S.L. (B06361547) / PLATAFORMA FEMAR SL (B91016238) | 1.348.178,21 € | España – Aceites vegetales – Acuerdo Marco Suministro de diversos tipos de aceites vegetales con destino a los Centros adscritos al Servicio Extremeño de Promoción de la Autonomía y Atención a la Dependencia (SEPAD) y a la Secretaría General de Servicios Sociales, Inclusión, Infancia y Familia, mediante Acuerdo Marco, por lotes.",
-    "url": "https://ted.europa.eu/es/notice/-/detail/748038-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> Sol de Valdivia S.L. (B06361547) / PLATAFORMA FEMAR SL (B91016238)</p><p><strong>Importe adjudicado:</strong> 1.348.178,21 €</p><p><strong>Objeto:</strong> España – Aceites vegetales – Acuerdo Marco Suministro de diversos tipos de aceites vegetales con destino a los Centros adscritos al Servicio Extremeño de Promoción de la Autonomía y Atención a la Dependencia (SEPAD) y a la Secretaría General de Servicios Sociales, Inclusión, Infancia y Familia, mediante Acuerdo Marco, por lotes.</p><p><strong>Número TED:</strong> 748038-2026</p><p><strong>Organismo contratante:</strong> Consejería de Salud y Atención a la Dependencia</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/748038-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-10-28T02:00:00+01:00",
-    "adjudicatario": "Sol de Valdivia S.L. (B06361547) / PLATAFORMA FEMAR SL (B91016238)",
-    "importe": 1348178.21,
-    "objeto": "España – Aceites vegetales – Acuerdo Marco Suministro de diversos tipos de aceites vegetales con destino a los Centros adscritos al Servicio Extremeño de Promoción de la Autonomía y Atención a la Dependencia (SEPAD) y a la Secretaría General de Servicios Sociales, Inclusión, Infancia y Familia, mediante Acuerdo Marco, por lotes."
-  },
-  {
-    "id": "6d93b1b9155737e7559c35d3741a331fe3e829110ed28f285fca0d5c449c9e90",
-    "numero": "752487-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | CITRACC RAIL S.A. (A82803081) | 24.467.695,18 € | España – Trabajos de construcción de subestaciones ferroviarias – EJECUCIÓN DE LAS OBRAS Y REALIZACIÓN DEL MANTENIMIENTO DEL PROYECTO CONSTRUCTIVO DE LA SUBESTACIÓN ELÉCTRICA DE TRACCIÓN Y CENTROS DE AUTOTRANSFORMACIÓN ASOCIADOS DEL TRAMO RONDA-ALGECIRAS DE LA LÍNEA BOBADILLA-ALGECIRAS",
-    "url": "https://ted.europa.eu/es/notice/-/detail/752487-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> CITRACC RAIL S.A. (A82803081)</p><p><strong>Importe adjudicado:</strong> 24.467.695,18 €</p><p><strong>Objeto:</strong> España – Trabajos de construcción de subestaciones ferroviarias – EJECUCIÓN DE LAS OBRAS Y REALIZACIÓN DEL MANTENIMIENTO DEL PROYECTO CONSTRUCTIVO DE LA SUBESTACIÓN ELÉCTRICA DE TRACCIÓN Y CENTROS DE AUTOTRANSFORMACIÓN ASOCIADOS DEL TRAMO RONDA-ALGECIRAS DE LA LÍNEA BOBADILLA-ALGECIRAS</p><p><strong>Número TED:</strong> 752487-2026</p><p><strong>Organismo contratante:</strong> Administrador de Infraestructuras Ferroviarias</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/752487-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-10-29T02:00:00+01:00",
-    "adjudicatario": "CITRACC RAIL S.A. (A82803081)",
-    "importe": 24467695.18,
-    "objeto": "España – Trabajos de construcción de subestaciones ferroviarias – EJECUCIÓN DE LAS OBRAS Y REALIZACIÓN DEL MANTENIMIENTO DEL PROYECTO CONSTRUCTIVO DE LA SUBESTACIÓN ELÉCTRICA DE TRACCIÓN Y CENTROS DE AUTOTRANSFORMACIÓN ASOCIADOS DEL TRAMO RONDA-ALGECIRAS DE LA LÍNEA BOBADILLA-ALGECIRAS"
-  },
-  {
-    "id": "bee462cec88414466657a54cae1b9113b4debc5ed660ff18c78f735fbbb3772c",
-    "numero": "764044-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | Dawcul Limited (GB381520608) | 2.051.838,98 € | Croacia – Partes de turbinas de gas – REZERVNI DIJELOVI I USLUGA ZA ODRŽAVANJE TURBOELEKTRIČNIH AGREGATA: TEA 1/2/3/4, GT 1/2 /SPARE PARTS AND SERVICE FOR MAINTENANCE GENSETS: TEA 1/2/3/4, GT ½",
-    "url": "https://ted.europa.eu/es/notice/-/detail/764044-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> Dawcul Limited (GB381520608)</p><p><strong>Importe adjudicado:</strong> 2.051.838,98 €</p><p><strong>Objeto:</strong> Croacia – Partes de turbinas de gas – REZERVNI DIJELOVI I USLUGA ZA ODRŽAVANJE TURBOELEKTRIČNIH AGREGATA: TEA 1/2/3/4, GT 1/2 /SPARE PARTS AND SERVICE FOR MAINTENANCE GENSETS: TEA 1/2/3/4, GT ½</p><p><strong>Número TED:</strong> 764044-2026</p><p><strong>Organismo contratante:</strong> INA - Industrija nafte d.d., Zagreb</p><p><strong>País:</strong> HRV</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/764044-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-04T02:00:00+01:00",
-    "adjudicatario": "Dawcul Limited (GB381520608)",
-    "importe": 2051838.98,
-    "objeto": "Croacia – Partes de turbinas de gas – REZERVNI DIJELOVI I USLUGA ZA ODRŽAVANJE TURBOELEKTRIČNIH AGREGATA: TEA 1/2/3/4, GT 1/2 /SPARE PARTS AND SERVICE FOR MAINTENANCE GENSETS: TEA 1/2/3/4, GT ½"
-  },
-  {
-    "id": "379539554ed03964643933081a7d845a8da3b8928208566a272914481c351d07",
-    "numero": "762799-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | CYE CONTROL Y ESTUDIOS,S.L.U. (B15393689) / INVESTIGACION Y CONTROL LUGO,S.L. (B27027143) / APPLUS NORCONTROL,S.L.U. (B15044357) / EPTISA SERVICIOS DE INGENIERÍA, S.L. (B85097962) | 3.375.763,44 € | España – Servicios de ensayo, análisis y consultoría técnicos – Contrato de servicio para la realización de los trabajos: realización de ensayos, pruebas de control y estudios geotécnicos",
-    "url": "https://ted.europa.eu/es/notice/-/detail/762799-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> CYE CONTROL Y ESTUDIOS,S.L.U. (B15393689) / INVESTIGACION Y CONTROL LUGO,S.L. (B27027143) / APPLUS NORCONTROL,S.L.U. (B15044357) / EPTISA SERVICIOS DE INGENIERÍA, S.L. (B85097962)</p><p><strong>Importe adjudicado:</strong> 3.375.763,44 €</p><p><strong>Objeto:</strong> España – Servicios de ensayo, análisis y consultoría técnicos – Contrato de servicio para la realización de los trabajos: realización de ensayos, pruebas de control y estudios geotécnicos</p><p><strong>Número TED:</strong> 762799-2026</p><p><strong>Organismo contratante:</strong> Agencia Gallega de Infraestructuras</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/762799-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-03T02:00:00+01:00",
-    "adjudicatario": "CYE CONTROL Y ESTUDIOS,S.L.U. (B15393689) / INVESTIGACION Y CONTROL LUGO,S.L. (B27027143) / APPLUS NORCONTROL,S.L.U. (B15044357) / EPTISA SERVICIOS DE INGENIERÍA, S.L. (B85097962)",
-    "importe": 3375763.44,
-    "objeto": "España – Servicios de ensayo, análisis y consultoría técnicos – Contrato de servicio para la realización de los trabajos: realización de ensayos, pruebas de control y estudios geotécnicos"
-  },
-  {
-    "id": "496f5aea6a66b77e433bfc6087f0754f426a1df6c8d0f652725b52dd072672de",
-    "numero": "767870-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | SOLRED, S.A.. (A79707345) | 3.180.578,04 € | España – Tarjetas para la compra de carburante – SUMINISTRO Y GESTIÓN DEL CARBURANTE CON DESTINO A LA FLOTA DE VEHÍCULOS Y MAQUINARIA DE CANAL DE ISABEL II S.A., M.P. Y ENTE CANAL DE ISABEL II",
-    "url": "https://ted.europa.eu/es/notice/-/detail/767870-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> SOLRED, S.A.. (A79707345)</p><p><strong>Importe adjudicado:</strong> 3.180.578,04 €</p><p><strong>Objeto:</strong> España – Tarjetas para la compra de carburante – SUMINISTRO Y GESTIÓN DEL CARBURANTE CON DESTINO A LA FLOTA DE VEHÍCULOS Y MAQUINARIA DE CANAL DE ISABEL II S.A., M.P. Y ENTE CANAL DE ISABEL II</p><p><strong>Número TED:</strong> 767870-2026</p><p><strong>Organismo contratante:</strong> CANAL DE ISABEL II, S.A., M.P.</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/767870-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-05T02:00:00+01:00",
-    "adjudicatario": "SOLRED, S.A.. (A79707345)",
-    "importe": 3180578.04,
-    "objeto": "España – Tarjetas para la compra de carburante – SUMINISTRO Y GESTIÓN DEL CARBURANTE CON DESTINO A LA FLOTA DE VEHÍCULOS Y MAQUINARIA DE CANAL DE ISABEL II S.A., M.P. Y ENTE CANAL DE ISABEL II"
-  },
-  {
-    "id": "204f5cd071ab542e1c434823d6454a1895101af0168dad621fb9df3071dfbcdd",
-    "numero": "773480-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | MEDIKA, d.d. (36755252122) / OKTAL PHARMA d.o.o. (04492664153) / PHOENIX Farmacija d.o.o. (30750621355) / MEDICAL INTERTRADE d.o.o. (90058444277) / AGMAR d.o.o. (53229255187) | 3.536.957,00 € | Croacia – Productos farmacéuticos – Ostali lijekovi (koji nisu uključeni u kategorije pod rednim brojem 1. i 17.) - XVI - zajednička nabava",
-    "url": "https://ted.europa.eu/es/notice/-/detail/773480-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> MEDIKA, d.d. (36755252122) / OKTAL PHARMA d.o.o. (04492664153) / PHOENIX Farmacija d.o.o. (30750621355) / MEDICAL INTERTRADE d.o.o. (90058444277) / AGMAR d.o.o. (53229255187)</p><p><strong>Importe adjudicado:</strong> 3.536.957,00 €</p><p><strong>Objeto:</strong> Croacia – Productos farmacéuticos – Ostali lijekovi (koji nisu uključeni u kategorije pod rednim brojem 1. i 17.) - XVI - zajednička nabava</p><p><strong>Número TED:</strong> 773480-2026</p><p><strong>Organismo contratante:</strong> Klinički bolnički centar Zagreb / Klinički bolnički centar Osijek / Klinički bolnički centar Rijeka / KLINIČKI BOLNIČKI CENTAR SPLIT / Klinički bolnički centar Sestre milosrdnice / KB Dubrava / Klinička bolnica Merkur / KLINIKA ZA INFEKTIVNE BOLESTI DR. FRAN MIHALJEVIĆ / KLINIKA ZA ORTOPEDIJU LOVRAN / KLINIČKA BOLNICA SVETI DUH / Nacionalna memorijalna bolnica &quot;Dr. Juraj Njavro&quot; Vukovar / OPĆA BOLNICA DR. IVO PEDIŠIĆ SISAK / Klinika za psihijatriju Vrapče / OPĆA BOLNICA KARLOVAC / Opća bolnica Varaždin / OPĆA BOLNICA DR. TOMISLAV BARDEK KOPRIVNICA / Opća bolnica &quot;Dr. Anđelko Višić&quot; Bjelovar / OPĆA BOLNICA VIROVITICA / KLINIKA ZA DJEČJE BOLESTI ZAGREB / OPĆA BOLNICA ZADAR / OŽB NAŠICE / OPĆA BOLNICA ŠIBENSKO-KNINSKE ŽUPANIJE / Opća bolnica Pula - Ospedale Generale di Pola / OPĆA BOLNICA DUBROVNIK / Opća bolnica Zabok i bolnica hrvatskih veterana / OPĆA I VETERANSKA BOLNICA &quot;HRVATSKI PONOS&quot; KNIN / OPĆA ŽUPANIJSKA BOLNICA VINKOVCI / OPĆA ŽUPANIJSKA BOLNICA POŽEGA / Opća bolnica Dr. Josip Benčević Slavonski Brod / Županijska bolnica Čakovec / NEUROPSIHIJATRIJSKA BOLNICA DR. IVAN BARBOT POPOVAČA / OPĆA BOLNICA NOVA GRADIŠKA / OPĆA BOLNICA GOSPIĆ / Opća županijska bolnica Pakrac i bolnica hrvatskih veterana / Opća bolnica i bolnica branitelja domovinskog rata Ogulin / Specijalna bolnica za plućne bolesti</p><p><strong>País:</strong> HRV</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/773480-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-06T02:00:00+01:00",
-    "adjudicatario": "MEDIKA, d.d. (36755252122) / OKTAL PHARMA d.o.o. (04492664153) / PHOENIX Farmacija d.o.o. (30750621355) / MEDICAL INTERTRADE d.o.o. (90058444277) / AGMAR d.o.o. (53229255187)",
-    "importe": 3536957.0,
-    "objeto": "Croacia – Productos farmacéuticos – Ostali lijekovi (koji nisu uključeni u kategorije pod rednim brojem 1. i 17.) - XVI - zajednička nabava"
-  },
-  {
-    "id": "28712c44336334139e1d76400d79e5736dde2a464e61bd17fe225bd787bb4187",
-    "numero": "796050-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | ITURRI, S.A. (A41050113) | 1.494.000,00 € | España – Vehículos de motor para usos especiales – suministro de dieciseis (16) vehículos contra incendios y salvamento con destino al sistema bomberos provincia de sevilla",
-    "url": "https://ted.europa.eu/es/notice/-/detail/796050-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> ITURRI, S.A. (A41050113)</p><p><strong>Importe adjudicado:</strong> 1.494.000,00 €</p><p><strong>Objeto:</strong> España – Vehículos de motor para usos especiales – suministro de dieciseis (16) vehículos contra incendios y salvamento con destino al sistema bomberos provincia de sevilla</p><p><strong>Número TED:</strong> 796050-2026</p><p><strong>Organismo contratante:</strong> Pleno de la Diputación Provincial de Sevilla</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/796050-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-16T02:00:00+01:00",
-    "adjudicatario": "ITURRI, S.A. (A41050113)",
-    "importe": 1494000.0,
-    "objeto": "España – Vehículos de motor para usos especiales – suministro de dieciseis (16) vehículos contra incendios y salvamento con destino al sistema bomberos provincia de sevilla"
-  },
-  {
-    "id": "062a01d418a00b0fd38db1509d230b623d1101cf541b9bb5716754426f1c92f2",
-    "numero": "788880-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | kopfarchitekten GmbH (Tel: 07832/9785-0) | 825.992,00 € | Alemania – Servicios de arquitectura para edificios – VgV ARC Alter Jakob_BEK2",
-    "url": "https://ted.europa.eu/es/notice/-/detail/788880-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> kopfarchitekten GmbH (Tel: 07832/9785-0)</p><p><strong>Importe adjudicado:</strong> 825.992,00 €</p><p><strong>Objeto:</strong> Alemania – Servicios de arquitectura para edificios – VgV ARC Alter Jakob_BEK2</p><p><strong>Número TED:</strong> 788880-2026</p><p><strong>Organismo contratante:</strong> Gemeinde Schutterwald</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/788880-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-12T02:00:00+01:00",
-    "adjudicatario": "kopfarchitekten GmbH (Tel: 07832/9785-0)",
-    "importe": 825992.0,
-    "objeto": "Alemania – Servicios de arquitectura para edificios – VgV ARC Alter Jakob_BEK2"
-  },
-  {
-    "id": "bf50404fd0ab8146d8bb5757543074f4e36a57f408117ee924180f96a54902f7",
-    "numero": "805972-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | Generali Italia S.p.A - Agenzia Generale di Padova Pedrocchi (04516590280) / Stradiotto Assicura srl (04167340266) / Bene Assicurazioni S.p.a Società Benefit (09599100964) / VITTORIA ASSICURAZIONI SPA (01329510158) / HDI GLOBAL SPECIALTY SE (Rappresentanza Generale per l'Italia) (05396540964) | 3.279.144,75 € | Italia – Servicios de seguros – Gara europea telematica a procedura aperta in n. 6 (sei) lotti per l'affidamento dei servizi assicurativi a favore dell'Università degli Studi di Padova.",
-    "url": "https://ted.europa.eu/es/notice/-/detail/805972-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> Generali Italia S.p.A - Agenzia Generale di Padova Pedrocchi (04516590280) / Stradiotto Assicura srl (04167340266) / Bene Assicurazioni S.p.a Società Benefit (09599100964) / VITTORIA ASSICURAZIONI SPA (01329510158) / HDI GLOBAL SPECIALTY SE (Rappresentanza Generale per l&#x27;Italia) (05396540964)</p><p><strong>Importe adjudicado:</strong> 3.279.144,75 €</p><p><strong>Objeto:</strong> Italia – Servicios de seguros – Gara europea telematica a procedura aperta in n. 6 (sei) lotti per l&#x27;affidamento dei servizi assicurativi a favore dell&#x27;Università degli Studi di Padova.</p><p><strong>Número TED:</strong> 805972-2026</p><p><strong>Organismo contratante:</strong> UFFICIO GARE</p><p><strong>País:</strong> ITA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/805972-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-19T02:00:00+01:00",
-    "adjudicatario": "Generali Italia S.p.A - Agenzia Generale di Padova Pedrocchi (04516590280) / Stradiotto Assicura srl (04167340266) / Bene Assicurazioni S.p.a Società Benefit (09599100964) / VITTORIA ASSICURAZIONI SPA (01329510158) / HDI GLOBAL SPECIALTY SE (Rappresentanza Generale per l'Italia) (05396540964)",
-    "importe": 3279144.75,
-    "objeto": "Italia – Servicios de seguros – Gara europea telematica a procedura aperta in n. 6 (sei) lotti per l'affidamento dei servizi assicurativi a favore dell'Università degli Studi di Padova."
-  },
-  {
-    "id": "869be8a402858474a3911d26e117db5005f1ef273b74be8d8ca073edbb2915b6",
-    "numero": "828869-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | “HERMANOS RUBIO GRUPO CONSTRUCTOR HERCE, S.L.U. y CONSTRUCCIONES Y OBRAS VALBUENA, S.A.U. UNIÓN TEMPORAL DE EMPRESAS, LOTE 1 CASTROVIDO”, LEY 18/1982 DE 26 DE MAYO, denominada abreviadamente “UTE HERCE-VALBUENA, LOTE 1 CASTROVIDO” (303312) | 2.365.964,59 € | España – Construcción de planta depuradora de aguas residuales – Contratación de obra para construcción depuradoras de aguas residuales de los núcleos urbanos del entorno de la presa de Castrovido en el río Arlanza (Burgos).",
-    "url": "https://ted.europa.eu/es/notice/-/detail/828869-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> “HERMANOS RUBIO GRUPO CONSTRUCTOR HERCE, S.L.U. y CONSTRUCCIONES Y OBRAS VALBUENA, S.A.U. UNIÓN TEMPORAL DE EMPRESAS, LOTE 1 CASTROVIDO”, LEY 18/1982 DE 26 DE MAYO, denominada abreviadamente “UTE HERCE-VALBUENA, LOTE 1 CASTROVIDO” (303312)</p><p><strong>Importe adjudicado:</strong> 2.365.964,59 €</p><p><strong>Objeto:</strong> España – Construcción de planta depuradora de aguas residuales – Contratación de obra para construcción depuradoras de aguas residuales de los núcleos urbanos del entorno de la presa de Castrovido en el río Arlanza (Burgos).</p><p><strong>Número TED:</strong> 828869-2026</p><p><strong>Organismo contratante:</strong> Dirección General del Agua</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/828869-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-30T02:00:00+01:00",
-    "adjudicatario": "“HERMANOS RUBIO GRUPO CONSTRUCTOR HERCE, S.L.U. y CONSTRUCCIONES Y OBRAS VALBUENA, S.A.U. UNIÓN TEMPORAL DE EMPRESAS, LOTE 1 CASTROVIDO”, LEY 18/1982 DE 26 DE MAYO, denominada abreviadamente “UTE HERCE-VALBUENA, LOTE 1 CASTROVIDO” (303312)",
-    "importe": 2365964.59,
-    "objeto": "España – Construcción de planta depuradora de aguas residuales – Contratación de obra para construcción depuradoras de aguas residuales de los núcleos urbanos del entorno de la presa de Castrovido en el río Arlanza (Burgos)."
-  },
-  {
-    "id": "31a4b3de34e36df5f45b4d518595556c66623081157053d87424a015fa4a02fa",
-    "numero": "741332-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | Uniself-Sociedade de Restaurantes Públicos e Privados, SA (501323325) | 555.577,23 € | Portugal – Servicios de cantina y de suministros de comidas desde el exterior – 40039026 - Aquisição de serviços de fornecimento de alimentação a doentes e pessoal da ULSSJ, durante o mês de outubro de 2026 - Pólos HSJ, HSAC e HSM",
-    "url": "https://ted.europa.eu/es/notice/-/detail/741332-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> Uniself-Sociedade de Restaurantes Públicos e Privados, SA (501323325)</p><p><strong>Importe adjudicado:</strong> 555.577,23 €</p><p><strong>Objeto:</strong> Portugal – Servicios de cantina y de suministros de comidas desde el exterior – 40039026 - Aquisição de serviços de fornecimento de alimentação a doentes e pessoal da ULSSJ, durante o mês de outubro de 2026 - Pólos HSJ, HSAC e HSM</p><p><strong>Número TED:</strong> 741332-2026</p><p><strong>Organismo contratante:</strong> Unidade Local de Saúde de São José, EPE</p><p><strong>País:</strong> PRT</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/741332-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T02:00:00+02:00",
-    "fecha_publicacion": "2026-10-27T02:00:00+01:00",
-    "adjudicatario": "Uniself-Sociedade de Restaurantes Públicos e Privados, SA (501323325)",
-    "importe": 555577.23,
-    "objeto": "Portugal – Servicios de cantina y de suministros de comidas desde el exterior – 40039026 - Aquisição de serviços de fornecimento de alimentação a doentes e pessoal da ULSSJ, durante o mês de outubro de 2026 - Pólos HSJ, HSAC e HSM"
-  },
-  {
-    "id": "e4312cd177c9804747cdcc35a0945bfbb7465cf12365a542a970909b6f5aee12",
-    "numero": "787215-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | Patrick McCaffrey and Sons Ltd (9765233U) | 842.599,91 € | Irlanda – Obras viales – SCC2026 0082 N16 Lugatober to County Boundary Pavement Resurfacing Contract Retender",
-    "url": "https://ted.europa.eu/es/notice/-/detail/787215-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> Patrick McCaffrey and Sons Ltd (9765233U)</p><p><strong>Importe adjudicado:</strong> 842.599,91 €</p><p><strong>Objeto:</strong> Irlanda – Obras viales – SCC2026 0082 N16 Lugatober to County Boundary Pavement Resurfacing Contract Retender</p><p><strong>Número TED:</strong> 787215-2026</p><p><strong>Organismo contratante:</strong> Sligo County Council</p><p><strong>País:</strong> IRL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/787215-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T02:00:00+02:00",
-    "fecha_publicacion": "2026-11-12T02:00:00+01:00",
-    "adjudicatario": "Patrick McCaffrey and Sons Ltd (9765233U)",
-    "importe": 842599.91,
-    "objeto": "Irlanda – Obras viales – SCC2026 0082 N16 Lugatober to County Boundary Pavement Resurfacing Contract Retender"
-  },
-  {
-    "id": "251de531a947fea9a461bbaea4fc85dd2cc30f6c06352ac86862792beac3ba3c",
-    "numero": "812484-2026",
-    "titulo": "ADJUDICADA UE | 24/09/2026 | AvaaTech (73165204) | 700.000,00 € | Irlanda – Aparatos de detección y análisis – CON1788 Request for Tender for the Supply, Delivery, Installation and Commissioning of a High-Resolution Research grade X-ray Fluorescence (XRF) Core Scanner for University of Galway.",
-    "url": "https://ted.europa.eu/es/notice/-/detail/812484-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 24/09/2026</p><p><strong>Adjudicatario:</strong> AvaaTech (73165204)</p><p><strong>Importe adjudicado:</strong> 700.000,00 €</p><p><strong>Objeto:</strong> Irlanda – Aparatos de detección y análisis – CON1788 Request for Tender for the Supply, Delivery, Installation and Commissioning of a High-Resolution Research grade X-ray Fluorescence (XRF) Core Scanner for University of Galway.</p><p><strong>Número TED:</strong> 812484-2026</p><p><strong>Organismo contratante:</strong> University of Galway (ID 1400)</p><p><strong>País:</strong> IRL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/812484-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-24T02:00:00+02:00",
-    "fecha_publicacion": "2026-11-23T02:00:00+01:00",
-    "adjudicatario": "AvaaTech (73165204)",
-    "importe": 700000.0,
-    "objeto": "Irlanda – Aparatos de detección y análisis – CON1788 Request for Tender for the Supply, Delivery, Installation and Commissioning of a High-Resolution Research grade X-ray Fluorescence (XRF) Core Scanner for University of Galway."
-  },
-  {
-    "id": "c9c013e970465f9600ba6a6a93aae479305fcc7c7aaee122e1e7b17208f3985f",
-    "numero": "716396-2026",
-    "titulo": "ADJUDICADA UE | 23/09/2026 | Bayer Oy (1703777-4) | 630.000,00 € | Finlandia – Equipamiento y artículos médicos, farmacéuticos y de higiene personal – HP203/26 Medrad automaattiruiskujen kulutustarvikkeet",
-    "url": "https://ted.europa.eu/es/notice/-/detail/716396-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 23/09/2026</p><p><strong>Adjudicatario:</strong> Bayer Oy (1703777-4)</p><p><strong>Importe adjudicado:</strong> 630.000,00 €</p><p><strong>Objeto:</strong> Finlandia – Equipamiento y artículos médicos, farmacéuticos y de higiene personal – HP203/26 Medrad automaattiruiskujen kulutustarvikkeet</p><p><strong>Número TED:</strong> 716396-2026</p><p><strong>Organismo contratante:</strong> Varsinais-Suomen hyvinvointialue</p><p><strong>País:</strong> FIN</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/716396-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-23T05:00:00+02:00",
-    "fecha_publicacion": "2026-10-16T04:00:00+02:00",
-    "adjudicatario": "Bayer Oy (1703777-4)",
-    "importe": 630000.0,
-    "objeto": "Finlandia – Equipamiento y artículos médicos, farmacéuticos y de higiene personal – HP203/26 Medrad automaattiruiskujen kulutustarvikkeet"
-  },
-  {
-    "id": "555c72e7f6a442238cc35347e1a7c87be45ee0f648e1d7a27303c873a3a21e15",
-    "numero": "660459-2026",
-    "titulo": "ADJUDICADA UE | 23/09/2026 | LLOYD'S INSURANCE COMPANY S.A. (10548370963) | 2.200.000,00 € | Italia – Servicios de seguros – PROCEDURA APERTA CON CRITERIO DI AGGIUDICAZIONE OEPV AI SENSI DEGLI ART. 71 E 108 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DELLA COPERTURA ASSICURATIVA RESPONSABILITA CIVILE VERSO TERZI E LAVORATORI (RCT/",
-    "url": "https://ted.europa.eu/es/notice/-/detail/660459-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 23/09/2026</p><p><strong>Adjudicatario:</strong> LLOYD&#x27;S INSURANCE COMPANY S.A. (10548370963)</p><p><strong>Importe adjudicado:</strong> 2.200.000,00 €</p><p><strong>Objeto:</strong> Italia – Servicios de seguros – PROCEDURA APERTA CON CRITERIO DI AGGIUDICAZIONE OEPV AI SENSI DEGLI ART. 71 E 108 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DELLA COPERTURA ASSICURATIVA RESPONSABILITA CIVILE VERSO TERZI E LAVORATORI (RCT/</p><p><strong>Número TED:</strong> 660459-2026</p><p><strong>Organismo contratante:</strong> COMUNE DI RICCIONE</p><p><strong>País:</strong> ITA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/660459-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-09-23T04:00:00+02:00",
-    "fecha_publicacion": "2026-09-25T04:00:00+02:00",
-    "adjudicatario": "LLOYD'S INSURANCE COMPANY S.A. (10548370963)",
-    "importe": 2200000.0,
-    "objeto": "Italia – Servicios de seguros – PROCEDURA APERTA CON CRITERIO DI AGGIUDICAZIONE OEPV AI SENSI DEGLI ART. 71 E 108 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DELLA COPERTURA ASSICURATIVA RESPONSABILITA CIVILE VERSO TERZI E LAVORATORI (RCT/"
   }
 ]
