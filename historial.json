@@ -156,6 +156,30 @@
     "objeto": "Italia – Servicios de seguros – Provincia di Varese - servizi assicurativi suddivisi in n. 3 lotti - durata 5 anni (lotto 1)"
   },
   {
+    "id": "df5cc0c7c841c62b780d0f8d6646cae024da276de2d1736e1829d0dc848e23d0",
+    "numero": "879710-2026",
+    "titulo": "ADJUDICADA UE | 15/12/2026 | Fsas Technologies GesmbH (ATU47648808) | 7.314.942,00 € | Austria – Redes – Fujitsu - Server-, Storage-Systeme, Netzwerkkomponenten",
+    "url": "https://ted.europa.eu/es/notice/-/detail/879710-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 15/12/2026</p><p><strong>Adjudicatario:</strong> Fsas Technologies GesmbH (ATU47648808)</p><p><strong>Importe adjudicado:</strong> 7.314.942,00 €</p><p><strong>Objeto:</strong> Austria – Redes – Fujitsu - Server-, Storage-Systeme, Netzwerkkomponenten</p><p><strong>Número TED:</strong> 879710-2026</p><p><strong>Organismo contratante:</strong> IT-Services der Sozialversicherung GmbH</p><p><strong>País:</strong> AUT</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/879710-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-12-15T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "Fsas Technologies GesmbH (ATU47648808)",
+    "importe": 7314942.0,
+    "objeto": "Austria – Redes – Fujitsu - Server-, Storage-Systeme, Netzwerkkomponenten"
+  },
+  {
+    "id": "82bb03785ffc006d1e2416966c6bc6b9b3b12ae476b7157d29aa95389bdd9b32",
+    "numero": "879853-2026",
+    "titulo": "ADJUDICADA UE | 15/12/2026 | IBM Österreich (ATU36829900) | 1.742.538,00 € | Austria – Servidores – SSN - Hersteller IBM",
+    "url": "https://ted.europa.eu/es/notice/-/detail/879853-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 15/12/2026</p><p><strong>Adjudicatario:</strong> IBM Österreich (ATU36829900)</p><p><strong>Importe adjudicado:</strong> 1.742.538,00 €</p><p><strong>Objeto:</strong> Austria – Servidores – SSN - Hersteller IBM</p><p><strong>Número TED:</strong> 879853-2026</p><p><strong>Organismo contratante:</strong> IT-Services der Sozialversicherung GmbH</p><p><strong>País:</strong> AUT</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/879853-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-12-15T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "IBM Österreich (ATU36829900)",
+    "importe": 1742538.0,
+    "objeto": "Austria – Servidores – SSN - Hersteller IBM"
+  },
+  {
     "id": "dc1242155b0e4ec783d1dbfd902071e40f2aa1c10787dc7c98fbe53413914922",
     "numero": "869063-2026",
     "titulo": "ADJUDICADA UE | 14/12/2026 | pd.MEDIENLOGISTIK GmbH (0821/777 3397) | 818.470,00 € | Alemania – Servicios de envío por correo – Zustelldienstleistungen von Beitragsbescheiden und Mahnungen",
@@ -718,6 +742,18 @@
     "adjudicatario": "AIREON LLC (0454192084)",
     "importe": 6000000.0,
     "objeto": "España – Servicios de vigilancia – Provisión de servicio de vigilancia ADS-B vía satélite en el FIR Canarias"
+  },
+  {
+    "id": "b426904f2bfa0188b9f4a61a813e8e44af67b5dac6f94c912cab9f1f9650c967",
+    "numero": "880080-2026",
+    "titulo": "ADJUDICADA UE | 27/11/2026 | Synguard NV (0786224788) | 1.000.000,00 € | Bélgica – Sistemas y dispositivos de vigilancia y seguridad – QOZB25-3642 - Raamovereenkomst voor levering van materialen en diensten in het kader van het project Toegangscontrole - Bestek TD/112891",
+    "url": "https://ted.europa.eu/es/notice/-/detail/880080-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 27/11/2026</p><p><strong>Adjudicatario:</strong> Synguard NV (0786224788)</p><p><strong>Importe adjudicado:</strong> 1.000.000,00 €</p><p><strong>Objeto:</strong> Bélgica – Sistemas y dispositivos de vigilancia y seguridad – QOZB25-3642 - Raamovereenkomst voor levering van materialen en diensten in het kader van het project Toegangscontrole - Bestek TD/112891</p><p><strong>Número TED:</strong> 880080-2026</p><p><strong>Organismo contratante:</strong> Associatie KU Leuven</p><p><strong>País:</strong> BEL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/880080-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-27T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "Synguard NV (0786224788)",
+    "importe": 1000000.0,
+    "objeto": "Bélgica – Sistemas y dispositivos de vigilancia y seguridad – QOZB25-3642 - Raamovereenkomst voor levering van materialen en diensten in het kader van het project Toegangscontrole - Bestek TD/112891"
   },
   {
     "id": "01ab0b536ec76756a47367a80d1f0e469fbe83e93580a79e351dffcc8832afb1",
@@ -2388,6 +2424,18 @@
     "objeto": "Francia – Puesta a punto de instalaciones de calefacción – Marché d'exploitation des installations thermiques"
   },
   {
+    "id": "03268634e0eafd2b285de833d8d5116f507acbd4f4e3094c2361bfb4342b5598",
+    "numero": "879645-2026",
+    "titulo": "ADJUDICADA UE | 03/11/2026 | ASI (41830737700055) | 720.000,00 € | Francia – Servicios de reparación y mantenimiento de equipos de seguridad – Accord-cadre avec émission de bons de commande pour la maintenance des dispositifs de sécurité incendie des résidences de Vendée Habitat - années 2027 à 2030",
+    "url": "https://ted.europa.eu/es/notice/-/detail/879645-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 03/11/2026</p><p><strong>Adjudicatario:</strong> ASI (41830737700055)</p><p><strong>Importe adjudicado:</strong> 720.000,00 €</p><p><strong>Objeto:</strong> Francia – Servicios de reparación y mantenimiento de equipos de seguridad – Accord-cadre avec émission de bons de commande pour la maintenance des dispositifs de sécurité incendie des résidences de Vendée Habitat - années 2027 à 2030</p><p><strong>Número TED:</strong> 879645-2026</p><p><strong>Organismo contratante:</strong> Vendée Habitat</p><p><strong>País:</strong> FRA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/879645-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-03T03:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "ASI (41830737700055)",
+    "importe": 720000.0,
+    "objeto": "Francia – Servicios de reparación y mantenimiento de equipos de seguridad – Accord-cadre avec émission de bons de commande pour la maintenance des dispositifs de sécurité incendie des résidences de Vendée Habitat - années 2027 à 2030"
+  },
+  {
     "id": "c6311a664cadbfab2948c8cd4337df6729db3b2caa1794f86b952cd98341d532",
     "numero": "775850-2026",
     "titulo": "ADJUDICADA UE | 03/11/2026 | Rolla & Stoll Abwassertechnik GmbH (cba1f44b-adef-4591-813b-05413031816c) | 971.286,09 € | Alemania – Servicios de reparación y mantenimiento de bombas, válvulas, grifos y contenedores de metal – Rahmenvertrages für Wartung, Generalinspektion und Reparatur von Leichtflüssigkeitsabscheidern",
@@ -2506,6 +2554,18 @@
     "adjudicatario": "COTRA d.o.o. (36080822108)",
     "importe": 840800.0,
     "objeto": "Croacia – Motores, generadores y transformadores eléctricos – 2. generacija energetski učinkovitih transformatora 35/21(10,5) kV, snage 16 MVA"
+  },
+  {
+    "id": "d92711c4a0caa9a7564159332aea1a03f1dcae4c73b66eb1297b7c0039e9e379",
+    "numero": "880012-2026",
+    "titulo": "ADJUDICADA UE | 03/11/2026 | EIFFAGE ROUTE (43360419600538) / CIMEO CONSTRUCTION (34102292900036) / DB FACADE (75008013700045) / CHARPENTES LE TRUDET (95003269800025) / ATELIER DES TOITS (98445692100019) | 7.541.047,00 € | Francia – Trabajos de construcción – 26S0093 - Construction d'un ensemble de trois bâtiments de 58 logements collectifs Lotissement Plaisance à Theix-Noyalo",
+    "url": "https://ted.europa.eu/es/notice/-/detail/880012-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 03/11/2026</p><p><strong>Adjudicatario:</strong> EIFFAGE ROUTE (43360419600538) / CIMEO CONSTRUCTION (34102292900036) / DB FACADE (75008013700045) / CHARPENTES LE TRUDET (95003269800025) / ATELIER DES TOITS (98445692100019)</p><p><strong>Importe adjudicado:</strong> 7.541.047,00 €</p><p><strong>Objeto:</strong> Francia – Trabajos de construcción – 26S0093 - Construction d&#x27;un ensemble de trois bâtiments de 58 logements collectifs Lotissement Plaisance à Theix-Noyalo</p><p><strong>Número TED:</strong> 880012-2026</p><p><strong>Organismo contratante:</strong> Morbihan Habitat (56)</p><p><strong>País:</strong> FRA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/880012-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-11-03T02:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "EIFFAGE ROUTE (43360419600538) / CIMEO CONSTRUCTION (34102292900036) / DB FACADE (75008013700045) / CHARPENTES LE TRUDET (95003269800025) / ATELIER DES TOITS (98445692100019)",
+    "importe": 7541047.0,
+    "objeto": "Francia – Trabajos de construcción – 26S0093 - Construction d'un ensemble de trois bâtiments de 58 logements collectifs Lotissement Plaisance à Theix-Noyalo"
   },
   {
     "id": "3e8ee069d16686e99fa341295a39dfc6dadb74aa9b87abe8c8b55c1587e67bef",
@@ -3058,6 +3118,18 @@
     "adjudicatario": "LA REGIE DU PAYS DE MEAUX (49397811800039) / SENI (66203223400376) / EDS Groupe LABRENNE (32409588400056) / PLECO SERVICES GROUPE (88048351600022)",
     "importe": 9545197.4,
     "objeto": "Francia – Servicios de limpieza – Prestations de nettoyage sur le patrimoine immobilier de Pays de Meaux Habitat"
+  },
+  {
+    "id": "a6eb25c1d0a907bf60edf3fbbd8d4e6cd8e8f79b650b7724561771faaaaa0bde",
+    "numero": "879086-2026",
+    "titulo": "ADJUDICADA UE | 27/10/2026 | FONDAZIONE ISTITUTO DEI SORDI DI TORINO ONLUS (08120540011) | 537.193,44 € | Italia – Servicios de bienestar social proporcionados a minusválidos – GARA EUROPEA A PROCEDURA APERTA TELEMATICA AI SENSI DELL&#8217;ART. 71 DEL D. LGS. 36/2023 PER L&#8217;APPALTO DI SERVIZI PER LA REALIZZAZIONE DI INTERVENTI SOCIO-EDUCATIVI TERRITORIALI A FAVORE DI PERSONE CON DISABILITA&#8217; NEL TERRITORIO CONSORTILE. PERIODO:01/01/2027-31/12/2029. LOTTO N. 1 - 2 - 3 - 4.",
+    "url": "https://ted.europa.eu/es/notice/-/detail/879086-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 27/10/2026</p><p><strong>Adjudicatario:</strong> FONDAZIONE ISTITUTO DEI SORDI DI TORINO ONLUS (08120540011)</p><p><strong>Importe adjudicado:</strong> 537.193,44 €</p><p><strong>Objeto:</strong> Italia – Servicios de bienestar social proporcionados a minusválidos – GARA EUROPEA A PROCEDURA APERTA TELEMATICA AI SENSI DELL&amp;#8217;ART. 71 DEL D. LGS. 36/2023 PER L&amp;#8217;APPALTO DI SERVIZI PER LA REALIZZAZIONE DI INTERVENTI SOCIO-EDUCATIVI TERRITORIALI A FAVORE DI PERSONE CON DISABILITA&amp;#8217; NEL TERRITORIO CONSORTILE. PERIODO:01/01/2027-31/12/2029. LOTTO N. 1 - 2 - 3 - 4.</p><p><strong>Número TED:</strong> 879086-2026</p><p><strong>Organismo contratante:</strong> Consorzio Intercomunale dei Servizi Socio Assistenziali - CIRIE&#x27;</p><p><strong>País:</strong> ITA</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/879086-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-27T03:00:00+01:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "FONDAZIONE ISTITUTO DEI SORDI DI TORINO ONLUS (08120540011)",
+    "importe": 537193.44,
+    "objeto": "Italia – Servicios de bienestar social proporcionados a minusválidos – GARA EUROPEA A PROCEDURA APERTA TELEMATICA AI SENSI DELL&#8217;ART. 71 DEL D. LGS. 36/2023 PER L&#8217;APPALTO DI SERVIZI PER LA REALIZZAZIONE DI INTERVENTI SOCIO-EDUCATIVI TERRITORIALI A FAVORE DI PERSONE CON DISABILITA&#8217; NEL TERRITORIO CONSORTILE. PERIODO:01/01/2027-31/12/2029. LOTTO N. 1 - 2 - 3 - 4."
   },
   {
     "id": "cf8b681eee24ce30f28c4cb6b167c3ce183674c53c6fdc3438b8bbdd57aaa1bd",
@@ -3924,6 +3996,18 @@
     "objeto": "España – Tiendas de campaña – Acuerdo Marco de material individual de campaña para unidades de la Armada"
   },
   {
+    "id": "ad167e991f158679aa3999855af75b226348cf2a29072588dff9c155b175aa02",
+    "numero": "875125-2026",
+    "titulo": "ADJUDICADA UE | 19/10/2026 | Kristof Papeleu (0830670188_02e04c76-c796-4f60-af1c-d22b4cb92a99) | 4.029.466,03 € | Bélgica – Trabajos de construcción ferroviaria – 57/52/3/25/021 Projects North. Vernieuwen spoorstaven in de provincies Oost-Vlaanderen, West-Vlaanderen, Vlaams-Brabant en Antwerpen. Raamovereenkomst",
+    "url": "https://ted.europa.eu/es/notice/-/detail/875125-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 19/10/2026</p><p><strong>Adjudicatario:</strong> Kristof Papeleu (0830670188_02e04c76-c796-4f60-af1c-d22b4cb92a99)</p><p><strong>Importe adjudicado:</strong> 4.029.466,03 €</p><p><strong>Objeto:</strong> Bélgica – Trabajos de construcción ferroviaria – 57/52/3/25/021 Projects North. Vernieuwen spoorstaven in de provincies Oost-Vlaanderen, West-Vlaanderen, Vlaams-Brabant en Antwerpen. Raamovereenkomst</p><p><strong>Número TED:</strong> 875125-2026</p><p><strong>Organismo contratante:</strong> Infrabel nv</p><p><strong>País:</strong> BEL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/875125-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-19T04:00:00+02:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "Kristof Papeleu (0830670188_02e04c76-c796-4f60-af1c-d22b4cb92a99)",
+    "importe": 4029466.03,
+    "objeto": "Bélgica – Trabajos de construcción ferroviaria – 57/52/3/25/021 Projects North. Vernieuwen spoorstaven in de provincies Oost-Vlaanderen, West-Vlaanderen, Vlaams-Brabant en Antwerpen. Raamovereenkomst"
+  },
+  {
     "id": "794ef8853e9dbc64dae0963694a9c188fbca1d829a02169b21a8704227f9f133",
     "numero": "726561-2026",
     "titulo": "ADJUDICADA UE | 19/10/2026 | Banner Group Limited (05510758) | 1.500.000,00 € | Irlanda – Papelería – TR3154 ESB National Stationary Supply",
@@ -4402,6 +4486,18 @@
     "adjudicatario": "Enni Energie & Umwelt Niederrhein GmbH (a00e8466-bbe9-4b7e-854a-ad20f118b9f1)",
     "importe": 2000000.0,
     "objeto": "Alemania – Electricidad – Stromausschreibung Kurbetriebsgesellschaft Bad Salzdetfurth mbH 2027"
+  },
+  {
+    "id": "ff60a1e7097d341ee1f9f14168ee4d4db1dd6db445f346a1bc3ee4184ce60b7c",
+    "numero": "879483-2026",
+    "titulo": "ADJUDICADA UE | 13/10/2026 | ΠΑΝΟΥΣΑΚΗΣ ΕΛΑΣΤΙΚΑ Ι.Κ.Ε. (801189166) | 525.802,16 € | Grecia – Neumáticos para vehículos ligeros y para vehículos pesados – ΠΡΟΜΗΘΕΙΑ ΕΛΑΣΤΙΚΩΝ ΟΧΗΜΑΤΩΝ ΚΑΙ ΜΗΧΑΝΗΜΑΤΩΝ ΕΡΓΟΥ",
+    "url": "https://ted.europa.eu/es/notice/-/detail/879483-2026",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 13/10/2026</p><p><strong>Adjudicatario:</strong> ΠΑΝΟΥΣΑΚΗΣ ΕΛΑΣΤΙΚΑ Ι.Κ.Ε. (801189166)</p><p><strong>Importe adjudicado:</strong> 525.802,16 €</p><p><strong>Objeto:</strong> Grecia – Neumáticos para vehículos ligeros y para vehículos pesados – ΠΡΟΜΗΘΕΙΑ ΕΛΑΣΤΙΚΩΝ ΟΧΗΜΑΤΩΝ ΚΑΙ ΜΗΧΑΝΗΜΑΤΩΝ ΕΡΓΟΥ</p><p><strong>Número TED:</strong> 879483-2026</p><p><strong>Organismo contratante:</strong> ΔΗΜΟΣ ΚΗΦΙΣΙΑΣ</p><p><strong>País:</strong> GRC</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/879483-2026\">Abrir adjudicación oficial en TED</a></p>",
+    "fecha_adjudicacion": "2026-10-13T05:00:00+02:00",
+    "fecha_publicacion": "2026-12-17T02:00:00+01:00",
+    "adjudicatario": "ΠΑΝΟΥΣΑΚΗΣ ΕΛΑΣΤΙΚΑ Ι.Κ.Ε. (801189166)",
+    "importe": 525802.16,
+    "objeto": "Grecia – Neumáticos para vehículos ligeros y para vehículos pesados – ΠΡΟΜΗΘΕΙΑ ΕΛΑΣΤΙΚΩΝ ΟΧΗΜΑΤΩΝ ΚΑΙ ΜΗΧΑΝΗΜΑΤΩΝ ΕΡΓΟΥ"
   },
   {
     "id": "11f84143e7f06383b04b5e120d711dc97d9f36ff04be761c3697be365e557215",
@@ -5902,101 +5998,5 @@
     "adjudicatario": "SPECIALIST COMPUTER CENTRES S.L. (B81644387)",
     "importe": 831743.6,
     "objeto": "España – Mantenimiento y reparación de equipos de redes de datos – MANTENIMIENTO DE SWITCHES BROCADE"
-  },
-  {
-    "id": "379393528f5fbc60ffbb043f0723a442e20d2c6556588624baca3112259c08d6",
-    "numero": "781436-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | EMPLEDIS SL (B02228203) | 519.457,95 € | España – Servicios de limpieza de edificios – Servicio de limpieza del edificio Sede de la Dirección Provincial del INSS de Murcia y sus centros dependientes, durante el ejercicio 2027.",
-    "url": "https://ted.europa.eu/es/notice/-/detail/781436-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> EMPLEDIS SL (B02228203)</p><p><strong>Importe adjudicado:</strong> 519.457,95 €</p><p><strong>Objeto:</strong> España – Servicios de limpieza de edificios – Servicio de limpieza del edificio Sede de la Dirección Provincial del INSS de Murcia y sus centros dependientes, durante el ejercicio 2027.</p><p><strong>Número TED:</strong> 781436-2026</p><p><strong>Organismo contratante:</strong> INSS-Dirección Provincial de Murcia</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/781436-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-10T02:00:00+01:00",
-    "adjudicatario": "EMPLEDIS SL (B02228203)",
-    "importe": 519457.95,
-    "objeto": "España – Servicios de limpieza de edificios – Servicio de limpieza del edificio Sede de la Dirección Provincial del INSS de Murcia y sus centros dependientes, durante el ejercicio 2027."
-  },
-  {
-    "id": "f5f8323e8d688f6a556e9b6c3d25186a9ea3c13d2ebcf799a4cb9c80d6784259",
-    "numero": "765854-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | think about IT GmbH (DE814837991) | 910.917,00 € | Alemania – Ordenadores personales – Lieferung von Thin-Client-PCs mit vorinstalliertem IGEL OS 12",
-    "url": "https://ted.europa.eu/es/notice/-/detail/765854-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> think about IT GmbH (DE814837991)</p><p><strong>Importe adjudicado:</strong> 910.917,00 €</p><p><strong>Objeto:</strong> Alemania – Ordenadores personales – Lieferung von Thin-Client-PCs mit vorinstalliertem IGEL OS 12</p><p><strong>Número TED:</strong> 765854-2026</p><p><strong>Organismo contratante:</strong> Gesundheit Nord gGmbH</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/765854-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-04T02:00:00+01:00",
-    "adjudicatario": "think about IT GmbH (DE814837991)",
-    "importe": 910917.0,
-    "objeto": "Alemania – Ordenadores personales – Lieferung von Thin-Client-PCs mit vorinstalliertem IGEL OS 12"
-  },
-  {
-    "id": "e517efbb17e8b3cd19c91383a915861004ba912dd0ef66baa1da3e69ea82c1be",
-    "numero": "787708-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | ARIETE SEGURIDAD S.A., AIME SEGURIDAD S.L., DEPORTES UNIÓN TEMPORAL DE EMPRESAS LEY 18/1982 (U05701396) | 3.304.287,72 € | España – Servicios de seguridad – Seguridad y vigilancia en las instalaciones deportivas adscritas a la Dirección General de Deportes",
-    "url": "https://ted.europa.eu/es/notice/-/detail/787708-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> ARIETE SEGURIDAD S.A., AIME SEGURIDAD S.L., DEPORTES UNIÓN TEMPORAL DE EMPRESAS LEY 18/1982 (U05701396)</p><p><strong>Importe adjudicado:</strong> 3.304.287,72 €</p><p><strong>Objeto:</strong> España – Servicios de seguridad – Seguridad y vigilancia en las instalaciones deportivas adscritas a la Dirección General de Deportes</p><p><strong>Número TED:</strong> 787708-2026</p><p><strong>Organismo contratante:</strong> Comunidad de Madrid-Consejería de Cultura, Turismo y Deporte</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/787708-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-12T02:00:00+01:00",
-    "adjudicatario": "ARIETE SEGURIDAD S.A., AIME SEGURIDAD S.L., DEPORTES UNIÓN TEMPORAL DE EMPRESAS LEY 18/1982 (U05701396)",
-    "importe": 3304287.72,
-    "objeto": "España – Servicios de seguridad – Seguridad y vigilancia en las instalaciones deportivas adscritas a la Dirección General de Deportes"
-  },
-  {
-    "id": "22f4493657b20dc4641cff1d27728bea5f1c655afea8d6fe3e0d5ba58d85f9c2",
-    "numero": "789013-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | LD-Event GmbH (DE305301777) | 2.424.714,85 € | Alemania – Servicios de suministro de comidas para otras empresas e instituciones – Cateringdienstleistungen für Flüchtlingsunterkünfte 55523000-2",
-    "url": "https://ted.europa.eu/es/notice/-/detail/789013-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> LD-Event GmbH (DE305301777)</p><p><strong>Importe adjudicado:</strong> 2.424.714,85 €</p><p><strong>Objeto:</strong> Alemania – Servicios de suministro de comidas para otras empresas e instituciones – Cateringdienstleistungen für Flüchtlingsunterkünfte 55523000-2</p><p><strong>Número TED:</strong> 789013-2026</p><p><strong>Organismo contratante:</strong> Land Berlin, vertreten durch das Landesamt für Flüchtlingsangelegenheiten</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/789013-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-12T02:00:00+01:00",
-    "adjudicatario": "LD-Event GmbH (DE305301777)",
-    "importe": 2424714.85,
-    "objeto": "Alemania – Servicios de suministro de comidas para otras empresas e instituciones – Cateringdienstleistungen für Flüchtlingsunterkünfte 55523000-2"
-  },
-  {
-    "id": "c28954793ee54480b3e6b9d9622683cf016b784a2ab2b98ebf2777de15521583",
-    "numero": "818414-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | GMT Gummi-Metall-Technik GmbH (DE143756857) / I2M SOLUCIONES TECNICAS S.L (****7459*) / RAIL LINE COMPONENTS,S.L.U. (B20947610) / TECOMAR, S.L. (B20071155) | 2.134.402,29 € | España – Productos de caucho – Suministro de silemblocks, muelles batra estrella, piezas caucho con requerimiento de calidad \"c\" 04.26",
-    "url": "https://ted.europa.eu/es/notice/-/detail/818414-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> GMT Gummi-Metall-Technik GmbH (DE143756857) / I2M SOLUCIONES TECNICAS S.L (****7459*) / RAIL LINE COMPONENTS,S.L.U. (B20947610) / TECOMAR, S.L. (B20071155)</p><p><strong>Importe adjudicado:</strong> 2.134.402,29 €</p><p><strong>Objeto:</strong> España – Productos de caucho – Suministro de silemblocks, muelles batra estrella, piezas caucho con requerimiento de calidad &quot;c&quot; 04.26</p><p><strong>Número TED:</strong> 818414-2026</p><p><strong>Organismo contratante:</strong> Dirección General de Renfe Ingeniería y Mantenimiento Sociedad Mercantil Estatal, S.A.</p><p><strong>País:</strong> ESP</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/818414-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
-    "fecha_publicacion": "2026-11-25T02:00:00+01:00",
-    "adjudicatario": "GMT Gummi-Metall-Technik GmbH (DE143756857) / I2M SOLUCIONES TECNICAS S.L (****7459*) / RAIL LINE COMPONENTS,S.L.U. (B20947610) / TECOMAR, S.L. (B20071155)",
-    "importe": 2134402.29,
-    "objeto": "España – Productos de caucho – Suministro de silemblocks, muelles batra estrella, piezas caucho con requerimiento de calidad \"c\" 04.26"
-  },
-  {
-    "id": "b23fabda2dfab4ce87240a677c6e820461ef013d76402a202e6f14e648efddb5",
-    "numero": "883770-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | Brobeil Aufzüge GmbH & Co. KG (DE 146 544 011) | 658.601,00 € | Alemania – Trabajos de construcción – Förderanlagen 2 nach Maschinenrichtlinie",
-    "url": "https://ted.europa.eu/es/notice/-/detail/883770-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> Brobeil Aufzüge GmbH &amp; Co. KG (DE 146 544 011)</p><p><strong>Importe adjudicado:</strong> 658.601,00 €</p><p><strong>Objeto:</strong> Alemania – Trabajos de construcción – Förderanlagen 2 nach Maschinenrichtlinie</p><p><strong>Número TED:</strong> 883770-2026</p><p><strong>Organismo contratante:</strong> Stadt Augsburg</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/883770-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T04:00:00+02:00",
-    "fecha_publicacion": "2026-12-18T02:00:00+01:00",
-    "adjudicatario": "Brobeil Aufzüge GmbH & Co. KG (DE 146 544 011)",
-    "importe": 658601.0,
-    "objeto": "Alemania – Trabajos de construcción – Förderanlagen 2 nach Maschinenrichtlinie"
-  },
-  {
-    "id": "b0e2d395a53085f9cbf7cd47d493ff3514230ec60a275838a6527ebc073e6cd6",
-    "numero": "716733-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | PS Carmody Contractors Ltd (503735) | 2.280.462,33 € | Irlanda – Trabajos de construcción – UL1013 Proposed Fire Defect Remediation Works at Cappavilla Student Accomodation, University of Limerick",
-    "url": "https://ted.europa.eu/es/notice/-/detail/716733-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> PS Carmody Contractors Ltd (503735)</p><p><strong>Importe adjudicado:</strong> 2.280.462,33 €</p><p><strong>Objeto:</strong> Irlanda – Trabajos de construcción – UL1013 Proposed Fire Defect Remediation Works at Cappavilla Student Accomodation, University of Limerick</p><p><strong>Número TED:</strong> 716733-2026</p><p><strong>Organismo contratante:</strong> University of Limerick_1124</p><p><strong>País:</strong> IRL</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/716733-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T03:00:00+02:00",
-    "fecha_publicacion": "2026-10-16T04:00:00+02:00",
-    "adjudicatario": "PS Carmody Contractors Ltd (503735)",
-    "importe": 2280462.33,
-    "objeto": "Irlanda – Trabajos de construcción – UL1013 Proposed Fire Defect Remediation Works at Cappavilla Student Accomodation, University of Limerick"
-  },
-  {
-    "id": "1c1bfd0d0ce3a9a181cc71c6dda3dcd64769509d3d50623e607e9b8f0910aec1",
-    "numero": "688414-2026",
-    "titulo": "ADJUDICADA UE | 01/10/2026 | stadtwerker GmbH | 4.957.632,26 € | Alemania – Servicios de telecomunicaciones – Geförderter Gigabitausbau in der Stadt Bocholt – Hellgraue Flecken",
-    "url": "https://ted.europa.eu/es/notice/-/detail/688414-2026",
-    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA UE</p><p><strong>Fecha de adjudicación:</strong> 01/10/2026</p><p><strong>Adjudicatario:</strong> stadtwerker GmbH</p><p><strong>Importe adjudicado:</strong> 4.957.632,26 €</p><p><strong>Objeto:</strong> Alemania – Servicios de telecomunicaciones – Geförderter Gigabitausbau in der Stadt Bocholt – Hellgraue Flecken</p><p><strong>Número TED:</strong> 688414-2026</p><p><strong>Organismo contratante:</strong> Stadt Bocholt</p><p><strong>País:</strong> DEU</p><p><a href=\"https://ted.europa.eu/es/notice/-/detail/688414-2026\">Abrir adjudicación oficial en TED</a></p>",
-    "fecha_adjudicacion": "2026-10-01T02:00:00+02:00",
-    "fecha_publicacion": "2026-10-06T04:00:00+02:00",
-    "adjudicatario": "stadtwerker GmbH",
-    "importe": 4957632.26,
-    "objeto": "Alemania – Servicios de telecomunicaciones – Geförderter Gigabitausbau in der Stadt Bocholt – Hellgraue Flecken"
   }
 ]
